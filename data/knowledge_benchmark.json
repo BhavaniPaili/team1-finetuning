@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What is the SI unit of electric current?",
+    "options": {
+      "A": "Volt",
+      "B": "Ampere",
+      "C": "Ohm",
+      "D": "Watt"
+    },
+    "correct_option": "B",
+    "explanation": "The ampere (A) is the SI base unit of electric current."
+  },
+  {
+    "id": 2,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Which gas do plants primarily absorb from the atmosphere for photosynthesis?",
+    "options": {
+      "A": "Oxygen",
+      "B": "Nitrogen",
+      "C": "Carbon dioxide",
+      "D": "Hydrogen"
+    },
+    "correct_option": "C",
+    "explanation": "Plants absorb carbon dioxide and use it with water and light energy to produce glucose during photosynthesis."
+  },
+  {
+    "id": 3,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What is the atomic number of oxygen?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "correct_option": "C",
+    "explanation": "Oxygen has 8 protons, giving it an atomic number of 8."
+  },
+  {
+    "id": 4,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Which planet is known as the Red Planet?",
+    "options": {
+      "A": "Venus",
+      "B": "Mars",
+      "C": "Jupiter",
+      "D": "Saturn"
+    },
+    "correct_option": "B",
+    "explanation": "Mars appears red due to iron oxide (rust) on its surface."
+  },
+  {
+    "id": 5,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What is the value of the mathematical constant pi rounded to two decimal places?",
+    "options": {
+      "A": "3.12",
+      "B": "3.14",
+      "C": "3.16",
+      "D": "3.18"
+    },
+    "correct_option": "B",
+    "explanation": "Pi is approximately 3.14159, which rounds to 3.14."
+  },
+  {
+    "id": 6,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "In statistics, what does the term 'mean' refer to?",
+    "options": {
+      "A": "The middle value in a sorted dataset",
+      "B": "The most frequently occurring value",
+      "C": "The sum of values divided by the number of values",
+      "D": "The difference between the largest and smallest values"
+    },
+    "correct_option": "C",
+    "explanation": "The mean (average) is calculated by summing all values and dividing by the count of values."
+  },
+  {
+    "id": 7,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Which data structure uses First-In-First-Out (FIFO) ordering?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Tree",
+      "D": "Graph"
+    },
+    "correct_option": "B",
+    "explanation": "A queue processes elements in the order they were added, i.e., First-In-First-Out."
+  },
+  {
+    "id": 8,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What does the acronym 'AI' stand for in computer science?",
+    "options": {
+      "A": "Automated Interface",
+      "B": "Artificial Intelligence",
+      "C": "Applied Informatics",
+      "D": "Algorithmic Iteration"
+    },
+    "correct_option": "B",
+    "explanation": "AI stands for Artificial Intelligence, the field concerned with building systems that perform tasks requiring human-like intelligence."
+  },
+  {
+    "id": 9,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What is the primary function of an operating system's kernel?",
+    "options": {
+      "A": "To render graphics for applications",
+      "B": "To manage hardware resources and provide core services to programs",
+      "C": "To compile source code into machine code",
+      "D": "To provide a web browser interface"
+    },
+    "correct_option": "B",
+    "explanation": "The kernel is the core of an operating system, managing CPU, memory, and device resources for other programs."
+  },
+  {
+    "id": 10,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Which protocol is primarily used to translate domain names into IP addresses?",
+    "options": {
+      "A": "HTTP",
+      "B": "FTP",
+      "C": "DNS",
+      "D": "SMTP"
+    },
+    "correct_option": "C",
+    "explanation": "DNS (Domain Name System) resolves human-readable domain names into IP addresses."
+  },
+  {
+    "id": 11,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "In which year did World War II end?",
+    "options": {
+      "A": "1943",
+      "B": "1944",
+      "C": "1945",
+      "D": "1946"
+    },
+    "correct_option": "C",
+    "explanation": "World War II ended in 1945 with the surrender of Japan in September following Germany's surrender in May."
+  },
+  {
+    "id": 12,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Which is the longest river in the world by length?",
+    "options": {
+      "A": "Amazon River",
+      "B": "Nile River",
+      "C": "Yangtze River",
+      "D": "Mississippi River"
+    },
+    "correct_option": "B",
+    "explanation": "The Nile River is generally considered the longest river in the world, at roughly 6,650 km."
+  },
+  {
+    "id": 13,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What economic term describes a sustained increase in the general price level of goods and services?",
+    "options": {
+      "A": "Deflation",
+      "B": "Inflation",
+      "C": "Stagnation",
+      "D": "Recession"
+    },
+    "correct_option": "B",
+    "explanation": "Inflation refers to a general and sustained rise in prices over time, reducing purchasing power."
+  },
+  {
+    "id": 14,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "In business, what does 'ROI' stand for?",
+    "options": {
+      "A": "Rate of Interest",
+      "B": "Return on Investment",
+      "C": "Revenue over Income",
+      "D": "Ratio of Inflation"
+    },
+    "correct_option": "B",
+    "explanation": "ROI (Return on Investment) measures the profitability of an investment relative to its cost."
+  },
+  {
+    "id": 15,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "What is the legal term for a written statement made under oath?",
+    "options": {
+      "A": "Affidavit",
+      "B": "Subpoena",
+      "C": "Injunction",
+      "D": "Deposition"
+    },
+    "correct_option": "A",
+    "explanation": "An affidavit is a written statement confirmed by oath, used as evidence in legal proceedings."
+  },
+  {
+    "id": 16,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Which part of the human body is primarily responsible for pumping blood?",
+    "options": {
+      "A": "Lungs",
+      "B": "Liver",
+      "C": "Heart",
+      "D": "Kidneys"
+    },
+    "correct_option": "C",
+    "explanation": "The heart is the muscular organ that pumps blood throughout the circulatory system."
+  },
+  {
+    "id": 17,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "According to Freud's structural model of personality, which component operates on the 'pleasure principle'?",
+    "options": {
+      "A": "Ego",
+      "B": "Superego",
+      "C": "Id",
+      "D": "Persona"
+    },
+    "correct_option": "C",
+    "explanation": "The id operates on the pleasure principle, seeking immediate gratification of desires."
+  },
+  {
+    "id": 18,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Who is traditionally credited as the author of the Socratic dialogues?",
+    "options": {
+      "A": "Aristotle",
+      "B": "Plato",
+      "C": "Epicurus",
+      "D": "Seneca"
+    },
+    "correct_option": "B",
+    "explanation": "Plato wrote the Socratic dialogues, which present the philosophy of his teacher Socrates."
+  },
+  {
+    "id": 19,
+    "category": "MMLU",
+    "difficulty": "Easy",
+    "question": "Who wrote the novel 'Pride and Prejudice'?",
+    "options": {
+      "A": "Charlotte Bronte",
+      "B": "Jane Austen",
+      "C": "Emily Bronte",
+      "D": "Mary Shelley"
+    },
+    "correct_option": "B",
+    "explanation": "Jane Austen authored 'Pride and Prejudice', published in 1813."
+  },
+  {
+    "id": 20,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "What is the term for a chemical reaction that absorbs heat from its surroundings?",
+    "options": {
+      "A": "Exothermic",
+      "B": "Endothermic",
+      "C": "Isothermic",
+      "D": "Catalytic"
+    },
+    "correct_option": "B",
+    "explanation": "Endothermic reactions absorb heat energy from their surroundings, resulting in a temperature decrease of the surroundings."
+  },
+  {
+    "id": 21,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which law states that the force acting on an object is equal to mass times acceleration?",
+    "options": {
+      "A": "Newton's First Law",
+      "B": "Newton's Second Law",
+      "C": "Newton's Third Law",
+      "D": "Law of Conservation of Momentum"
+    },
+    "correct_option": "B",
+    "explanation": "Newton's Second Law states F = ma, relating force, mass, and acceleration."
+  },
+  {
+    "id": 22,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "In genetics, what term describes an organism having two different alleles for a given gene?",
+    "options": {
+      "A": "Homozygous",
+      "B": "Heterozygous",
+      "C": "Haploid",
+      "D": "Diploid"
+    },
+    "correct_option": "B",
+    "explanation": "Heterozygous describes having two different alleles for a particular gene."
+  },
+  {
+    "id": 23,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which type of star is our Sun classified as based on its spectral type?",
+    "options": {
+      "A": "Red giant",
+      "B": "White dwarf",
+      "C": "G-type main-sequence star",
+      "D": "Blue supergiant"
+    },
+    "correct_option": "C",
+    "explanation": "The Sun is a G-type main-sequence star (G2V), often called a yellow dwarf."
+  },
+  {
+    "id": 24,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "What is the derivative of sin(x) with respect to x?",
+    "options": {
+      "A": "cos(x)",
+      "B": "-cos(x)",
+      "C": "-sin(x)",
+      "D": "tan(x)"
+    },
+    "correct_option": "A",
+    "explanation": "The derivative of sin(x) is cos(x) by standard calculus rules."
+  },
+  {
+    "id": 25,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "In statistics, what does a p-value of 0.03 typically indicate at a significance level of 0.05?",
+    "options": {
+      "A": "The result is not statistically significant",
+      "B": "The result is statistically significant",
+      "C": "The null hypothesis is definitely true",
+      "D": "The sample size was too small"
+    },
+    "correct_option": "B",
+    "explanation": "Since 0.03 is less than the 0.05 significance threshold, the result is considered statistically significant, leading to rejection of the null hypothesis."
+  },
+  {
+    "id": 26,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which sorting algorithm has an average-case time complexity of O(n log n) and uses a divide-and-conquer approach with a pivot element?",
+    "options": {
+      "A": "Bubble sort",
+      "B": "Insertion sort",
+      "C": "Quicksort",
+      "D": "Selection sort"
+    },
+    "correct_option": "C",
+    "explanation": "Quicksort uses divide-and-conquer with a pivot, achieving average-case O(n log n) time complexity."
+  },
+  {
+    "id": 27,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "In supervised machine learning, what best describes 'overfitting'?",
+    "options": {
+      "A": "The model performs poorly on both training and test data",
+      "B": "The model performs well on training data but poorly on unseen data",
+      "C": "The model has too few parameters to fit the data",
+      "D": "The model converges too quickly during training"
+    },
+    "correct_option": "B",
+    "explanation": "Overfitting occurs when a model learns training data too closely, including noise, and fails to generalize to unseen data."
+  },
+  {
+    "id": 28,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which OS scheduling algorithm can lead to starvation of long processes if not managed carefully?",
+    "options": {
+      "A": "First-Come-First-Served",
+      "B": "Shortest Job First",
+      "C": "Round Robin",
+      "D": "FIFO with fixed time slices only"
+    },
+    "correct_option": "B",
+    "explanation": "Shortest Job First can starve longer processes because shorter jobs are continuously prioritized ahead of them."
+  },
+  {
+    "id": 29,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "What networking device operates primarily at Layer 3 (Network Layer) of the OSI model to forward packets between different networks?",
+    "options": {
+      "A": "Switch",
+      "B": "Hub",
+      "C": "Router",
+      "D": "Repeater"
+    },
+    "correct_option": "C",
+    "explanation": "Routers operate at the Network Layer and forward packets between different networks based on IP addresses."
+  },
+  {
+    "id": 30,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which treaty formally ended World War I?",
+    "options": {
+      "A": "Treaty of Paris",
+      "B": "Treaty of Versailles",
+      "C": "Treaty of Vienna",
+      "D": "Treaty of Westphalia"
+    },
+    "correct_option": "B",
+    "explanation": "The Treaty of Versailles, signed in 1919, formally ended World War I between Germany and the Allied Powers."
+  },
+  {
+    "id": 31,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which mountain range separates Europe from Asia along part of the traditional continental boundary?",
+    "options": {
+      "A": "Alps",
+      "B": "Andes",
+      "C": "Ural Mountains",
+      "D": "Himalayas"
+    },
+    "correct_option": "C",
+    "explanation": "The Ural Mountains in Russia are traditionally considered part of the boundary between Europe and Asia."
+  },
+  {
+    "id": 32,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "In economics, what term describes a market structure with a single seller and no close substitutes?",
+    "options": {
+      "A": "Perfect competition",
+      "B": "Oligopoly",
+      "C": "Monopoly",
+      "D": "Monopsony"
+    },
+    "correct_option": "C",
+    "explanation": "A monopoly is a market structure with a single seller controlling the entire supply of a good with no close substitutes."
+  },
+  {
+    "id": 33,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "In business management, what does a SWOT analysis evaluate?",
+    "options": {
+      "A": "Sales, Wages, Operations, Taxes",
+      "B": "Strengths, Weaknesses, Opportunities, Threats",
+      "C": "Supply, Warehousing, Output, Transport",
+      "D": "Strategy, Workflow, Objectives, Timing"
+    },
+    "correct_option": "B",
+    "explanation": "SWOT analysis evaluates an organization's Strengths, Weaknesses, Opportunities, and Threats."
+  },
+  {
+    "id": 34,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "In contract law, what term refers to something of value exchanged between parties that makes a contract enforceable?",
+    "options": {
+      "A": "Consideration",
+      "B": "Estoppel",
+      "C": "Novation",
+      "D": "Indemnity"
+    },
+    "correct_option": "A",
+    "explanation": "Consideration is something of value exchanged between parties, a required element for a legally enforceable contract."
+  },
+  {
+    "id": 35,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which hormone is primarily responsible for regulating blood glucose levels by promoting glucose uptake into cells?",
+    "options": {
+      "A": "Glucagon",
+      "B": "Insulin",
+      "C": "Cortisol",
+      "D": "Adrenaline"
+    },
+    "correct_option": "B",
+    "explanation": "Insulin, produced by the pancreas, lowers blood glucose by promoting its uptake into cells."
+  },
+  {
+    "id": 36,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "According to Piaget's theory of cognitive development, at which stage do children develop object permanence?",
+    "options": {
+      "A": "Sensorimotor stage",
+      "B": "Preoperational stage",
+      "C": "Concrete operational stage",
+      "D": "Formal operational stage"
+    },
+    "correct_option": "A",
+    "explanation": "Object permanence develops during the sensorimotor stage, roughly from birth to age two, according to Piaget."
+  },
+  {
+    "id": 37,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which philosopher is most associated with the categorical imperative?",
+    "options": {
+      "A": "John Locke",
+      "B": "Immanuel Kant",
+      "C": "David Hume",
+      "D": "Jean-Paul Sartre"
+    },
+    "correct_option": "B",
+    "explanation": "Immanuel Kant developed the categorical imperative as a central concept of his deontological ethics."
+  },
+  {
+    "id": 38,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which literary device involves giving human traits to non-human things?",
+    "options": {
+      "A": "Metaphor",
+      "B": "Personification",
+      "C": "Alliteration",
+      "D": "Hyperbole"
+    },
+    "correct_option": "B",
+    "explanation": "Personification attributes human characteristics to non-human entities or objects."
+  },
+  {
+    "id": 39,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "What is the chemical formula for sulfuric acid?",
+    "options": {
+      "A": "HCl",
+      "B": "H2SO4",
+      "C": "HNO3",
+      "D": "H2CO3"
+    },
+    "correct_option": "B",
+    "explanation": "Sulfuric acid has the chemical formula H2SO4."
+  },
+  {
+    "id": 40,
+    "category": "MMLU",
+    "difficulty": "Medium",
+    "question": "Which layer of the OSI model is responsible for establishing, managing, and terminating sessions between applications?",
+    "options": {
+      "A": "Transport layer",
+      "B": "Session layer",
+      "C": "Presentation layer",
+      "D": "Application layer"
+    },
+    "correct_option": "B",
+    "explanation": "The Session layer manages and controls the dialogue (sessions) between two communicating devices."
+  },
+  {
+    "id": 41,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "In quantum mechanics, what does the Heisenberg Uncertainty Principle state about a particle's position and momentum?",
+    "options": {
+      "A": "They can both be measured with perfect accuracy simultaneously",
+      "B": "There is a fundamental limit to the precision with which both can be simultaneously known",
+      "C": "Position can be known exactly if momentum is ignored entirely",
+      "D": "Momentum has no relationship to measurement precision"
+    },
+    "correct_option": "B",
+    "explanation": "The Heisenberg Uncertainty Principle states there is a fundamental limit to how precisely both position and momentum can be simultaneously known."
+  },
+  {
+    "id": 42,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "Which enzyme is responsible for unwinding the DNA double helix during replication?",
+    "options": {
+      "A": "DNA polymerase",
+      "B": "DNA helicase",
+      "C": "DNA ligase",
+      "D": "RNA primase"
+    },
+    "correct_option": "B",
+    "explanation": "DNA helicase unwinds the double helix by breaking hydrogen bonds between base pairs during replication."
+  },
+  {
+    "id": 43,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "In computational complexity theory, what does it mean for a problem to be NP-complete?",
+    "options": {
+      "A": "It can be solved in polynomial time by any algorithm",
+      "B": "It is in NP and every problem in NP can be reduced to it in polynomial time",
+      "C": "It cannot be verified in polynomial time",
+      "D": "It is provably unsolvable"
+    },
+    "correct_option": "B",
+    "explanation": "An NP-complete problem is in NP, and every other NP problem can be reduced to it in polynomial time, making it among the hardest in NP."
+  },
+  {
+    "id": 44,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "Which economic theorem states that in a perfectly competitive market with no externalities, resource allocation will be Pareto efficient?",
+    "options": {
+      "A": "Coase Theorem",
+      "B": "First Fundamental Theorem of Welfare Economics",
+      "C": "Modigliani-Miller Theorem",
+      "D": "Arrow's Impossibility Theorem"
+    },
+    "correct_option": "B",
+    "explanation": "The First Fundamental Theorem of Welfare Economics states that competitive equilibrium in a market without externalities leads to Pareto efficient outcomes."
+  },
+  {
+    "id": 45,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "In operating systems, what condition must NOT hold to prevent deadlock according to the four necessary conditions (Coffman conditions)?",
+    "options": {
+      "A": "Mutual exclusion, hold and wait, no preemption, circular wait",
+      "B": "Only mutual exclusion is required",
+      "C": "Preemption alone causes deadlock",
+      "D": "Deadlock requires only circular wait, nothing else"
+    },
+    "correct_option": "A",
+    "explanation": "Deadlock requires all four Coffman conditions to hold simultaneously: mutual exclusion, hold and wait, no preemption, and circular wait; preventing any one avoids deadlock."
+  },
+  {
+    "id": 46,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "Which legal doctrine allows a court to disregard the corporate form and hold shareholders personally liable for corporate obligations?",
+    "options": {
+      "A": "Res judicata",
+      "B": "Piercing the corporate veil",
+      "C": "Doctrine of laches",
+      "D": "Ultra vires doctrine"
+    },
+    "correct_option": "B",
+    "explanation": "Piercing the corporate veil is the doctrine allowing courts to hold shareholders personally liable, disregarding the separate corporate entity, typically in cases of fraud or injustice."
+  },
+  {
+    "id": 47,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "In network security, what best describes a 'man-in-the-middle' attack?",
+    "options": {
+      "A": "An attacker floods a server with traffic to cause denial of service",
+      "B": "An attacker secretly intercepts and possibly alters communication between two parties who believe they are directly communicating",
+      "C": "An attacker guesses passwords through brute force",
+      "D": "An attacker infects a system with self-replicating malware"
+    },
+    "correct_option": "B",
+    "explanation": "A man-in-the-middle attack involves an attacker secretly intercepting and potentially altering communications between two parties."
+  },
+  {
+    "id": 48,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "According to Kant's ethics, what distinguishes a hypothetical imperative from a categorical imperative?",
+    "options": {
+      "A": "Hypothetical imperatives are unconditional moral laws, categorical imperatives are conditional",
+      "B": "Hypothetical imperatives are conditional on desired ends, categorical imperatives are unconditional moral obligations",
+      "C": "There is no distinction; both terms are synonymous",
+      "D": "Categorical imperatives apply only to hypothetical situations"
+    },
+    "correct_option": "B",
+    "explanation": "Hypothetical imperatives are conditional, dependent on desired goals ('if you want X, do Y'), while categorical imperatives are unconditional moral duties."
+  },
+  {
+    "id": 49,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "In astrophysics, what physical process powers the energy output of main-sequence stars like the Sun?",
+    "options": {
+      "A": "Gravitational collapse alone",
+      "B": "Nuclear fission of heavy elements",
+      "C": "Nuclear fusion of hydrogen into helium",
+      "D": "Chemical combustion"
+    },
+    "correct_option": "C",
+    "explanation": "Main-sequence stars generate energy primarily through nuclear fusion, converting hydrogen into helium in their cores."
+  },
+  {
+    "id": 50,
+    "category": "MMLU",
+    "difficulty": "Hard",
+    "question": "Which historical event is widely considered the immediate trigger for the outbreak of World War I?",
+    "options": {
+      "A": "The sinking of the Lusitania",
+      "B": "The assassination of Archduke Franz Ferdinand",
+      "C": "The invasion of Poland",
+      "D": "The signing of the Treaty of Versailles"
+    },
+    "correct_option": "B",
+    "explanation": "The assassination of Archduke Franz Ferdinand of Austria-Hungary in June 1914 is widely regarded as the immediate trigger for World War I."
+  },
+  {
+    "id": 51,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A store sells apples for $2 each. If Maria buys 7 apples, how much does she pay in total?",
+    "options": {
+      "A": "$12",
+      "B": "$14",
+      "C": "$16",
+      "D": "$9"
+    },
+    "correct_option": "B",
+    "explanation": "7 apples x $2 = $14."
+  },
+  {
+    "id": 52,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "Tom has 24 marbles and gives 9 to his friend. How many marbles does Tom have left?",
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "13"
+    },
+    "correct_option": "B",
+    "explanation": "24 - 9 = 15 marbles remain."
+  },
+  {
+    "id": 53,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A class has 30 students. If 40% of them are boys, how many boys are in the class?",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "correct_option": "B",
+    "explanation": "40% of 30 = 0.40 x 30 = 12."
+  },
+  {
+    "id": 54,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A recipe requires a ratio of 2 cups of flour to 1 cup of sugar. If you use 6 cups of flour, how many cups of sugar are needed?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "6"
+    },
+    "correct_option": "B",
+    "explanation": "The ratio is 2:1, so 6 cups of flour requires 6/2 = 3 cups of sugar."
+  },
+  {
+    "id": 55,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A train departs at 3:15 PM and arrives at 5:45 PM. How long is the journey?",
+    "options": {
+      "A": "2 hours",
+      "B": "2 hours 15 minutes",
+      "C": "2 hours 30 minutes",
+      "D": "3 hours"
+    },
+    "correct_option": "C",
+    "explanation": "From 3:15 PM to 5:45 PM is 2 hours and 30 minutes."
+  },
+  {
+    "id": 56,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A car travels at a constant speed of 60 km/h for 3 hours. How far does it travel?",
+    "options": {
+      "A": "120 km",
+      "B": "150 km",
+      "C": "180 km",
+      "D": "200 km"
+    },
+    "correct_option": "C",
+    "explanation": "Distance = speed x time = 60 x 3 = 180 km."
+  },
+  {
+    "id": 57,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A fair six-sided die is rolled once. What is the probability of rolling a number greater than 4?",
+    "options": {
+      "A": "1/6",
+      "B": "1/3",
+      "C": "1/2",
+      "D": "2/3"
+    },
+    "correct_option": "B",
+    "explanation": "Numbers greater than 4 are 5 and 6, so probability = 2/6 = 1/3."
+  },
+  {
+    "id": 58,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A shopkeeper buys an item for $50 and sells it for $65. What is the profit?",
+    "options": {
+      "A": "$10",
+      "B": "$15",
+      "C": "$20",
+      "D": "$25"
+    },
+    "correct_option": "B",
+    "explanation": "Profit = selling price - cost price = $65 - $50 = $15."
+  },
+  {
+    "id": 59,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A vendor buys goods for $80 and sells them for $70. What is the loss?",
+    "options": {
+      "A": "$5",
+      "B": "$10",
+      "C": "$15",
+      "D": "$20"
+    },
+    "correct_option": "B",
+    "explanation": "Loss = cost price - selling price = $80 - $70 = $10."
+  },
+  {
+    "id": 60,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "Solve for x: x + 12 = 30.",
+    "options": {
+      "A": "16",
+      "B": "18",
+      "C": "20",
+      "D": "22"
+    },
+    "correct_option": "B",
+    "explanation": "x = 30 - 12 = 18."
+  },
+  {
+    "id": 61,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "What is the area of a rectangle with length 8 cm and width 5 cm?",
+    "options": {
+      "A": "13 cm2",
+      "B": "35 cm2",
+      "C": "40 cm2",
+      "D": "45 cm2"
+    },
+    "correct_option": "C",
+    "explanation": "Area = length x width = 8 x 5 = 40 cm2."
+  },
+  {
+    "id": 62,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "If 5 workers can build a wall in 10 days, how many days would it take 10 workers to build the same wall, assuming constant work rate?",
+    "options": {
+      "A": "3 days",
+      "B": "5 days",
+      "C": "8 days",
+      "D": "10 days"
+    },
+    "correct_option": "B",
+    "explanation": "Doubling the workers halves the time: 10 days / 2 = 5 days."
+  },
+  {
+    "id": 63,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A jacket originally priced at $80 is discounted by 25%. What is the sale price?",
+    "options": {
+      "A": "$55",
+      "B": "$60",
+      "C": "$65",
+      "D": "$70"
+    },
+    "correct_option": "B",
+    "explanation": "25% of $80 = $20 discount; $80 - $20 = $60."
+  },
+  {
+    "id": 64,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A basket contains 12 red balls and 8 blue balls. What is the probability of randomly picking a blue ball?",
+    "options": {
+      "A": "2/5",
+      "B": "1/2",
+      "C": "3/5",
+      "D": "1/3"
+    },
+    "correct_option": "A",
+    "explanation": "Total balls = 20; probability of blue = 8/20 = 2/5."
+  },
+  {
+    "id": 65,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "John reads 15 pages per day. How many pages does he read in 12 days?",
+    "options": {
+      "A": "150",
+      "B": "165",
+      "C": "180",
+      "D": "195"
+    },
+    "correct_option": "C",
+    "explanation": "15 x 12 = 180 pages."
+  },
+  {
+    "id": 66,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A number is doubled and then increased by 5, resulting in 21. What is the original number?",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "correct_option": "C",
+    "explanation": "2x + 5 = 21 -> 2x = 16 -> x = 8."
+  },
+  {
+    "id": 67,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A rope is 18 meters long and is cut into 3 equal pieces. How long is each piece?",
+    "options": {
+      "A": "5 m",
+      "B": "6 m",
+      "C": "7 m",
+      "D": "9 m"
+    },
+    "correct_option": "B",
+    "explanation": "18 / 3 = 6 meters per piece."
+  },
+  {
+    "id": 68,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "If a shirt costs $25 and sales tax is 8%, what is the total price including tax?",
+    "options": {
+      "A": "$26",
+      "B": "$27",
+      "C": "$27.50",
+      "D": "$28"
+    },
+    "correct_option": "B",
+    "explanation": "8% of $25 = $2; total = $25 + $2 = $27."
+  },
+  {
+    "id": 69,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "A circle has a radius of 7 cm. Using pi \u2248 22/7, what is its circumference?",
+    "options": {
+      "A": "22 cm",
+      "B": "38.5 cm",
+      "C": "44 cm",
+      "D": "49 cm"
+    },
+    "correct_option": "C",
+    "explanation": "Circumference = 2 x pi x r = 2 x (22/7) x 7 = 44 cm."
+  },
+  {
+    "id": 70,
+    "category": "GSM8K",
+    "difficulty": "Easy",
+    "question": "Three friends split a restaurant bill of $90 equally. How much does each pay?",
+    "options": {
+      "A": "$25",
+      "B": "$28",
+      "C": "$30",
+      "D": "$32"
+    },
+    "correct_option": "C",
+    "explanation": "$90 / 3 = $30 per person."
+  },
+  {
+    "id": 71,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A store increases the price of an item by 20% and then offers a 20% discount on the new price. What is the net percentage change in price?",
+    "options": {
+      "A": "0% (no change)",
+      "B": "4% decrease",
+      "C": "4% increase",
+      "D": "10% decrease"
+    },
+    "correct_option": "B",
+    "explanation": "After a 20% increase, price = 1.2x. After a 20% discount, price = 1.2x x 0.8 = 0.96x, which is a 4% decrease from the original."
+  },
+  {
+    "id": 72,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "Two trains start from the same station and travel in opposite directions, one at 50 km/h and the other at 70 km/h. How far apart are they after 3 hours?",
+    "options": {
+      "A": "210 km",
+      "B": "300 km",
+      "C": "360 km",
+      "D": "420 km"
+    },
+    "correct_option": "C",
+    "explanation": "Combined speed = 50 + 70 = 120 km/h; distance = 120 x 3 = 360 km."
+  },
+  {
+    "id": 73,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A tank can be filled by pipe A in 6 hours and by pipe B in 3 hours. How long will it take to fill the tank if both pipes are opened together?",
+    "options": {
+      "A": "1.5 hours",
+      "B": "2 hours",
+      "C": "2.5 hours",
+      "D": "3 hours"
+    },
+    "correct_option": "B",
+    "explanation": "Combined rate = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 tank per hour, so it takes 2 hours."
+  },
+  {
+    "id": 74,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A sum of $5000 is invested at 8% simple annual interest. How much interest is earned after 3 years?",
+    "options": {
+      "A": "$1000",
+      "B": "$1100",
+      "C": "$1200",
+      "D": "$1300"
+    },
+    "correct_option": "C",
+    "explanation": "Simple interest = P x R x T = 5000 x 0.08 x 3 = $1200."
+  },
+  {
+    "id": 75,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "The ratio of boys to girls in a school is 3:5. If there are 240 students total, how many girls are there?",
+    "options": {
+      "A": "90",
+      "B": "120",
+      "C": "150",
+      "D": "160"
+    },
+    "correct_option": "C",
+    "explanation": "Total ratio parts = 3+5=8; girls = (5/8) x 240 = 150."
+  },
+  {
+    "id": 76,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A car travels 150 km in the first 2 hours and then 200 km in the next 3 hours. What is its average speed for the whole journey?",
+    "options": {
+      "A": "65 km/h",
+      "B": "70 km/h",
+      "C": "75 km/h",
+      "D": "80 km/h"
+    },
+    "correct_option": "B",
+    "explanation": "Total distance = 350 km, total time = 5 hours; average speed = 350/5 = 70 km/h."
+  },
+  {
+    "id": 77,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A merchant marks up an item by 40% above cost, then sells it at a 10% discount on the marked price. If the cost was $200, what is the final selling price?",
+    "options": {
+      "A": "$240",
+      "B": "$248",
+      "C": "$252",
+      "D": "$260"
+    },
+    "correct_option": "C",
+    "explanation": "Marked price = 200 x 1.4 = $280; after 10% discount, price = 280 x 0.9 = $252."
+  },
+  {
+    "id": 78,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A bag contains 4 red, 5 green, and 6 blue marbles. What is the probability of drawing a red or green marble in a single draw?",
+    "options": {
+      "A": "4/15",
+      "B": "5/15",
+      "C": "9/15",
+      "D": "11/15"
+    },
+    "correct_option": "C",
+    "explanation": "Total marbles = 15; red+green = 9; probability = 9/15 = 3/5."
+  },
+  {
+    "id": 79,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "Solve: 3x - 7 = 2x + 5.",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "correct_option": "B",
+    "explanation": "3x - 2x = 5 + 7 -> x = 12."
+  },
+  {
+    "id": 80,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "The perimeter of a rectangular garden is 60 meters, and its length is twice its width. What is the width?",
+    "options": {
+      "A": "8 m",
+      "B": "10 m",
+      "C": "12 m",
+      "D": "15 m"
+    },
+    "correct_option": "B",
+    "explanation": "Perimeter = 2(l+w) = 60, l=2w, so 2(2w+w)=60 -> 6w=60 -> w=10 m."
+  },
+  {
+    "id": 81,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A shop sells an item at a 15% loss for $170. What was the original cost price?",
+    "options": {
+      "A": "$190",
+      "B": "$195.50",
+      "C": "$200",
+      "D": "$205"
+    },
+    "correct_option": "C",
+    "explanation": "Selling price = 85% of cost; 170 = 0.85 x cost -> cost = 170/0.85 = $200."
+  },
+  {
+    "id": 82,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "If it takes 8 machines 12 hours to complete a job, how many hours would it take 6 machines to complete the same job, assuming equal work rates?",
+    "options": {
+      "A": "14 hours",
+      "B": "15 hours",
+      "C": "16 hours",
+      "D": "18 hours"
+    },
+    "correct_option": "C",
+    "explanation": "Work = 8 x 12 = 96 machine-hours; with 6 machines, time = 96/6 = 16 hours."
+  },
+  {
+    "id": 83,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A triangle has a base of 10 cm and a height of 8 cm. What is its area?",
+    "options": {
+      "A": "18 cm2",
+      "B": "36 cm2",
+      "C": "40 cm2",
+      "D": "80 cm2"
+    },
+    "correct_option": "C",
+    "explanation": "Area of triangle = 1/2 x base x height = 1/2 x 10 x 8 = 40 cm2."
+  },
+  {
+    "id": 84,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A group of friends' ages are in the ratio 2:3:4 and sum to 54. What is the age of the oldest friend?",
+    "options": {
+      "A": "18",
+      "B": "20",
+      "C": "22",
+      "D": "24"
+    },
+    "correct_option": "D",
+    "explanation": "Total parts = 2+3+4=9; each part = 54/9 = 6; oldest = 4 x 6 = 24."
+  },
+  {
+    "id": 85,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A survey shows 60% of respondents prefer tea and the rest prefer coffee. If 48 people prefer coffee, how many total people were surveyed?",
+    "options": {
+      "A": "100",
+      "B": "112",
+      "C": "120",
+      "D": "150"
+    },
+    "correct_option": "C",
+    "explanation": "Coffee = 40% of total; 48 = 0.4 x total -> total = 48/0.4 = 120."
+  },
+  {
+    "id": 86,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "Two dice are rolled together. What is the probability that the sum of the two dice equals 7?",
+    "options": {
+      "A": "1/6",
+      "B": "1/9",
+      "C": "1/12",
+      "D": "5/36"
+    },
+    "correct_option": "A",
+    "explanation": "There are 6 combinations that sum to 7 out of 36 total outcomes: 6/36 = 1/6."
+  },
+  {
+    "id": 87,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A car depreciates by 10% of its value each year. If it is worth $20,000 now, what will it be worth after 2 years?",
+    "options": {
+      "A": "$16,000",
+      "B": "$16,200",
+      "C": "$17,000",
+      "D": "$18,000"
+    },
+    "correct_option": "B",
+    "explanation": "After year 1: 20000 x 0.9 = 18000; after year 2: 18000 x 0.9 = 16200."
+  },
+  {
+    "id": 88,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A worker is paid $18 per hour for the first 8 hours and 1.5 times that rate for overtime. If she works 11 hours in a day, what is her total pay?",
+    "options": {
+      "A": "$198",
+      "B": "$207",
+      "C": "$216",
+      "D": "$225"
+    },
+    "correct_option": "D",
+    "explanation": "Regular pay = 8 x 18 = $144; overtime rate = 1.5 x 18 = $27/hr; overtime pay = 3 x 27 = $81; total = 144 + 81 = $225."
+  },
+  {
+    "id": 89,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A number increased by 25% equals 100. What is the original number?",
+    "options": {
+      "A": "75",
+      "B": "78",
+      "C": "80",
+      "D": "82"
+    },
+    "correct_option": "C",
+    "explanation": "1.25x = 100 -> x = 80."
+  },
+  {
+    "id": 90,
+    "category": "GSM8K",
+    "difficulty": "Medium",
+    "question": "A rectangular field has an area of 800 square meters and a width of 20 meters. What is its length?",
+    "options": {
+      "A": "30 m",
+      "B": "35 m",
+      "C": "40 m",
+      "D": "45 m"
+    },
+    "correct_option": "C",
+    "explanation": "Length = area / width = 800 / 20 = 40 m."
+  },
+  {
+    "id": 91,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A cyclist travels from town A to town B at 20 km/h and returns at 30 km/h along the same route. What is the average speed for the round trip?",
+    "options": {
+      "A": "24 km/h",
+      "B": "25 km/h",
+      "C": "26 km/h",
+      "D": "27 km/h"
+    },
+    "correct_option": "A",
+    "explanation": "Average speed for equal-distance round trips = 2ab/(a+b) = 2x20x30/(20+30) = 1200/50 = 24 km/h."
+  },
+  {
+    "id": 92,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "An urn contains 3 red and 7 white balls. Two balls are drawn without replacement. What is the probability both are red?",
+    "options": {
+      "A": "3/45",
+      "B": "6/90",
+      "C": "1/15",
+      "D": "3/25"
+    },
+    "correct_option": "C",
+    "explanation": "P(both red) = (3/10) x (2/9) = 6/90 = 1/15."
+  },
+  {
+    "id": 93,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A sum of money doubles itself in 8 years at simple interest. In how many years will it triple?",
+    "options": {
+      "A": "12 years",
+      "B": "14 years",
+      "C": "16 years",
+      "D": "20 years"
+    },
+    "correct_option": "C",
+    "explanation": "Doubling in 8 years means interest earned equals principal in 8 years, so annual rate = principal/8. To triple, need interest = 2 x principal, which takes 16 years."
+  },
+  {
+    "id": 94,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A shopkeeper sells two items at $600 each. On one, he makes a 20% profit, and on the other, a 20% loss. What is his overall profit or loss on the two transactions?",
+    "options": {
+      "A": "No profit or loss",
+      "B": "Loss of $50",
+      "C": "Profit of $50",
+      "D": "Loss of $100"
+    },
+    "correct_option": "B",
+    "explanation": "Cost of profit item = 600/1.2 = 500; cost of loss item = 600/0.8 = 750; total cost = 1250; total selling = 1200; loss = 1250-1200 = $50."
+  },
+  {
+    "id": 95,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A alone can complete a job in 12 days, and B alone can complete it in 18 days. They work together for 4 days, then A leaves. How many more days does B need to finish the remaining work?",
+    "options": {
+      "A": "6 days",
+      "B": "7 days",
+      "C": "8 days",
+      "D": "9 days"
+    },
+    "correct_option": "C",
+    "explanation": "Combined rate = 1/12 + 1/18 = 5/36 per day; in 4 days they complete 4 x 5/36 = 20/36 = 5/9 of the job, leaving 4/9. B's rate is 1/18 per day, so time = (4/9) / (1/18) = 8 days."
+  },
+  {
+    "id": 96,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "The sum of three consecutive even integers is 90. What is the largest of the three integers?",
+    "options": {
+      "A": "28",
+      "B": "30",
+      "C": "32",
+      "D": "34"
+    },
+    "correct_option": "C",
+    "explanation": "Let integers be n, n+2, n+4. Sum = 3n+6=90 -> n=28; largest = n+4 = 32."
+  },
+  {
+    "id": 97,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A boat travels 36 km upstream in 6 hours and returns downstream in 3 hours. What is the speed of the current?",
+    "options": {
+      "A": "2 km/h",
+      "B": "3 km/h",
+      "C": "4 km/h",
+      "D": "5 km/h"
+    },
+    "correct_option": "B",
+    "explanation": "Upstream speed = 6 km/h, downstream speed = 12 km/h. Boat speed = (6+12)/2 = 9 km/h; current speed = (12-6)/2 = 3 km/h."
+  },
+  {
+    "id": 98,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A test has 20 questions. Each correct answer earns 4 points and each incorrect answer loses 1 point. A student answers all questions and scores 65. How many questions did they answer correctly?",
+    "options": {
+      "A": "15",
+      "B": "16",
+      "C": "17",
+      "D": "18"
+    },
+    "correct_option": "C",
+    "explanation": "Let c = correct, (20-c) = incorrect. 4c - (20-c) = 65 -> 5c - 20 = 65 -> 5c = 85 -> c = 17."
+  },
+  {
+    "id": 99,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A rectangular swimming pool's length is 3 times its width. If the pool's perimeter is 96 meters, what is its area?",
+    "options": {
+      "A": "384 m2",
+      "B": "400 m2",
+      "C": "432 m2",
+      "D": "460 m2"
+    },
+    "correct_option": "C",
+    "explanation": "Perimeter = 2(l+w) = 96 -> l+w=48; l=3w -> 4w=48 -> w=12, l=36; area = 12x36 = 432 m2."
+  },
+  {
+    "id": 100,
+    "category": "GSM8K",
+    "difficulty": "Hard",
+    "question": "A car and a bus start moving toward each other from two cities 300 km apart. The car travels at 60 km/h and the bus at 40 km/h, but the bus starts 1 hour after the car. How long after the car starts will they meet?",
+    "options": {
+      "A": "3 hours",
+      "B": "3.2 hours",
+      "C": "3.4 hours",
+      "D": "3.6 hours"
+    },
+    "correct_option": "C",
+    "explanation": "In the first hour before the bus starts, the car covers 60 km, leaving 240 km between them. After that, combined closing speed is 100 km/h, so it takes 240/100 = 2.4 more hours. Total time from the car's start = 1 + 2.4 = 3.4 hours."
+  },
+  {
+    "id": 101,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return the sum of all integers in a list.\n\nWhich implementation is correct?\n\nA)\ndef sum_list(nums):\n    total = 0\n    for n in nums:\n        total += n\n    return total\n\nB)\ndef sum_list(nums):\n    total = 0\n    for n in nums:\n        total = n\n    return total\n\nC)\ndef sum_list(nums):\n    total = 1\n    for n in nums:\n        total += n\n    return total\n\nD)\ndef sum_list(nums):\n    total = 0\n    for n in nums[1:]:\n        total += n\n    return total",
+    "options": {
+      "A": "def sum_list(nums):\n    total = 0\n    for n in nums:\n        total += n\n    return total",
+      "B": "def sum_list(nums):\n    total = 0\n    for n in nums:\n        total = n\n    return total",
+      "C": "def sum_list(nums):\n    total = 1\n    for n in nums:\n        total += n\n    return total",
+      "D": "def sum_list(nums):\n    total = 0\n    for n in nums[1:]:\n        total += n\n    return total"
+    },
+    "correct_option": "A",
+    "explanation": "Option B overwrites total instead of accumulating. Option C starts at 1 instead of 0. Option D skips the first element. Option A correctly initializes at 0 and accumulates every element."
+  },
+  {
+    "id": 102,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return True if a number is even, False otherwise.\n\nWhich implementation is correct?\n\nA)\ndef is_even(n):\n    return n % 2 == 1\n\nB)\ndef is_even(n):\n    return n % 2 == 0\n\nC)\ndef is_even(n):\n    return n // 2 == 0\n\nD)\ndef is_even(n):\n    return n % 1 == 0",
+    "options": {
+      "A": "def is_even(n):\n    return n % 2 == 1",
+      "B": "def is_even(n):\n    return n % 2 == 0",
+      "C": "def is_even(n):\n    return n // 2 == 0",
+      "D": "def is_even(n):\n    return n % 1 == 0"
+    },
+    "correct_option": "B",
+    "explanation": "Option A has the condition inverted (checks odd). Option C incorrectly uses floor division. Option D always returns True for integers. Option B correctly checks remainder 0 when divided by 2."
+  },
+  {
+    "id": 103,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return the maximum value in a non-empty list.\n\nWhich implementation is correct?\n\nA)\ndef find_max(nums):\n    m = nums[0]\n    for n in nums:\n        if n > m:\n            m = n\n    return m\n\nB)\ndef find_max(nums):\n    m = 0\n    for n in nums:\n        if n > m:\n            m = n\n    return m\n\nC)\ndef find_max(nums):\n    m = nums[0]\n    for n in nums:\n        if n < m:\n            m = n\n    return m\n\nD)\ndef find_max(nums):\n    m = nums[0]\n    for n in nums[1:-1]:\n        if n > m:\n            m = n\n    return m",
+    "options": {
+      "A": "def find_max(nums):\n    m = nums[0]\n    for n in nums:\n        if n > m:\n            m = n\n    return m",
+      "B": "def find_max(nums):\n    m = 0\n    for n in nums:\n        if n > m:\n            m = n\n    return m",
+      "C": "def find_max(nums):\n    m = nums[0]\n    for n in nums:\n        if n < m:\n            m = n\n    return m",
+      "D": "def find_max(nums):\n    m = nums[0]\n    for n in nums[1:-1]:\n        if n > m:\n            m = n\n    return m"
+    },
+    "correct_option": "A",
+    "explanation": "Option B fails for lists of all-negative numbers since it starts at 0. Option C finds the minimum, not maximum. Option D skips the last element. Option A correctly initializes with the first element and scans all elements."
+  },
+  {
+    "id": 104,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Reverse a string.\n\nWhich implementation is correct?\n\nA)\ndef reverse_str(s):\n    return s[0:-1]\n\nB)\ndef reverse_str(s):\n    return s[::-1]\n\nC)\ndef reverse_str(s):\n    return s[::1]\n\nD)\ndef reverse_str(s):\n    return ''.join(sorted(s))",
+    "options": {
+      "A": "def reverse_str(s):\n    return s[0:-1]",
+      "B": "def reverse_str(s):\n    return s[::-1]",
+      "C": "def reverse_str(s):\n    return s[::1]",
+      "D": "def reverse_str(s):\n    return ''.join(sorted(s))"
+    },
+    "correct_option": "B",
+    "explanation": "Option A just removes the last character. Option C returns the string unchanged. Option D sorts characters alphabetically instead of reversing. Option B correctly uses slicing with a step of -1 to reverse the string."
+  },
+  {
+    "id": 105,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Check whether a string is a palindrome (reads the same forwards and backwards).\n\nWhich implementation is correct?\n\nA)\ndef is_palindrome(s):\n    return s == s[::-1]\n\nB)\ndef is_palindrome(s):\n    return s[1:] == s[::-1]\n\nC)\ndef is_palindrome(s):\n    return s == s[::1]\n\nD)\ndef is_palindrome(s):\n    return sorted(s) == s",
+    "options": {
+      "A": "def is_palindrome(s):\n    return s == s[::-1]",
+      "B": "def is_palindrome(s):\n    return s[1:] == s[::-1]",
+      "C": "def is_palindrome(s):\n    return s == s[::1]",
+      "D": "def is_palindrome(s):\n    return sorted(s) == s"
+    },
+    "correct_option": "A",
+    "explanation": "Option B compares a substring, causing wrong results. Option C compares the string to itself unchanged. Option D checks if the string is sorted, not a palindrome. Option A correctly compares the string with its reverse."
+  },
+  {
+    "id": 106,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Count the number of vowels (a, e, i, o, u) in a lowercase string.\n\nWhich implementation is correct?\n\nA)\ndef count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch in 'aeiou':\n            count += 1\n    return count\n\nB)\ndef count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch in 'aeiou':\n            count = 1\n    return count\n\nC)\ndef count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch not in 'aeiou':\n            count += 1\n    return count\n\nD)\ndef count_vowels(s):\n    return len(s)",
+    "options": {
+      "A": "def count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch in 'aeiou':\n            count += 1\n    return count",
+      "B": "def count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch in 'aeiou':\n            count = 1\n    return count",
+      "C": "def count_vowels(s):\n    count = 0\n    for ch in s:\n        if ch not in 'aeiou':\n            count += 1\n    return count",
+      "D": "def count_vowels(s):\n    return len(s)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B resets count to 1 instead of incrementing. Option C counts consonants instead of vowels. Option D just returns the string length. Option A correctly increments a counter for each vowel found."
+  },
+  {
+    "id": 107,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return a list of squares of all numbers in the input list.\n\nWhich implementation is correct?\n\nA)\ndef squares(nums):\n    return [n * n for n in nums]\n\nB)\ndef squares(nums):\n    return [n + n for n in nums]\n\nC)\ndef squares(nums):\n    return [n * n for n in nums[:-1]]\n\nD)\ndef squares(nums):\n    result = []\n    for n in nums:\n        result = [n * n]\n    return result",
+    "options": {
+      "A": "def squares(nums):\n    return [n * n for n in nums]",
+      "B": "def squares(nums):\n    return [n + n for n in nums]",
+      "C": "def squares(nums):\n    return [n * n for n in nums[:-1]]",
+      "D": "def squares(nums):\n    result = []\n    for n in nums:\n        result = [n * n]\n    return result"
+    },
+    "correct_option": "A",
+    "explanation": "Option B doubles instead of squaring. Option C skips the last element. Option D overwrites the result list each iteration instead of appending. Option A correctly builds a list of squares for every element."
+  },
+  {
+    "id": 108,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return the factorial of a non-negative integer n.\n\nWhich implementation is correct?\n\nA)\ndef factorial(n):\n    result = 1\n    for i in range(1, n + 1):\n        result *= i\n    return result\n\nB)\ndef factorial(n):\n    result = 1\n    for i in range(1, n):\n        result *= i\n    return result\n\nC)\ndef factorial(n):\n    result = 0\n    for i in range(1, n + 1):\n        result *= i\n    return result\n\nD)\ndef factorial(n):\n    result = 1\n    for i in range(0, n + 1):\n        result *= i\n    return result",
+    "options": {
+      "A": "def factorial(n):\n    result = 1\n    for i in range(1, n + 1):\n        result *= i\n    return result",
+      "B": "def factorial(n):\n    result = 1\n    for i in range(1, n):\n        result *= i\n    return result",
+      "C": "def factorial(n):\n    result = 0\n    for i in range(1, n + 1):\n        result *= i\n    return result",
+      "D": "def factorial(n):\n    result = 1\n    for i in range(0, n + 1):\n        result *= i\n    return result"
+    },
+    "correct_option": "A",
+    "explanation": "Option B stops one short (range excludes n), giving (n-1)!. Option C initializes result to 0, making the product always 0. Option D includes 0 in the range, which multiplies everything by 0. Option A correctly multiplies 1 through n."
+  },
+  {
+    "id": 109,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return True if a list contains any duplicate elements.\n\nWhich implementation is correct?\n\nA)\ndef has_duplicates(nums):\n    return len(nums) != len(set(nums))\n\nB)\ndef has_duplicates(nums):\n    return len(nums) == len(set(nums))\n\nC)\ndef has_duplicates(nums):\n    return len(set(nums)) > len(nums)\n\nD)\ndef has_duplicates(nums):\n    return len(nums) != len(nums)",
+    "options": {
+      "A": "def has_duplicates(nums):\n    return len(nums) != len(set(nums))",
+      "B": "def has_duplicates(nums):\n    return len(nums) == len(set(nums))",
+      "C": "def has_duplicates(nums):\n    return len(set(nums)) > len(nums)",
+      "D": "def has_duplicates(nums):\n    return len(nums) != len(nums)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B has the comparison inverted (returns True when there are no duplicates). Option C's condition can never be true since a set can't be larger than the list. Option D always returns False. Option A correctly compares list length to the deduplicated set's length."
+  },
+  {
+    "id": 110,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Return the number of elements in a list that are greater than a given threshold.\n\nWhich implementation is correct?\n\nA)\ndef count_greater(nums, threshold):\n    count = 0\n    for n in nums:\n        if n > threshold:\n            count += 1\n    return count\n\nB)\ndef count_greater(nums, threshold):\n    count = 0\n    for n in nums:\n        if n >= threshold:\n            count += 1\n    return count\n\nC)\ndef count_greater(nums, threshold):\n    count = 0\n    for n in nums:\n        if n < threshold:\n            count += 1\n    return count\n\nD)\ndef count_greater(nums, threshold):\n    return len(nums)",
+    "options": {
+      "A": "def count_greater(nums, threshold):\n    count = 0\n    for n in nums:\n        if n > threshold:\n            count += 1\n    return count",
+      "B": "def count_greater(nums, threshold):\n    count = 0\n    for n in nums:\n        if n >= threshold:\n            count += 1\n    return count",
+      "C": "def count_greater(nums, threshold):\n    count = 0\n    for n in nums:\n        if n < threshold:\n            count += 1\n    return count",
+      "D": "def count_greater(nums, threshold):\n    return len(nums)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B incorrectly includes elements equal to the threshold. Option C counts elements less than the threshold instead. Option D ignores the threshold entirely. Option A correctly counts only strictly-greater elements."
+  },
+  {
+    "id": 111,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Return the nth Fibonacci number (0-indexed, fib(0)=0, fib(1)=1) using iteration.\n\nWhich implementation is correct?\n\nA)\ndef fib(n):\n    if n == 0:\n        return 0\n    a, b = 0, 1\n    for _ in range(n - 1):\n        a, b = b, a + b\n    return b\n\nB)\ndef fib(n):\n    if n == 0:\n        return 0\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return b\n\nC)\ndef fib(n):\n    a, b = 1, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n\nD)\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n - 1):\n        a, b = a + b, a\n    return b",
+    "options": {
+      "A": "def fib(n):\n    if n == 0:\n        return 0\n    a, b = 0, 1\n    for _ in range(n - 1):\n        a, b = b, a + b\n    return b",
+      "B": "def fib(n):\n    if n == 0:\n        return 0\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return b",
+      "C": "def fib(n):\n    a, b = 1, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+      "D": "def fib(n):\n    a, b = 0, 1\n    for _ in range(n - 1):\n        a, b = a + b, a\n    return b"
+    },
+    "correct_option": "A",
+    "explanation": "Option B runs one extra iteration, off by one. Option C initializes both a and b to 1, giving wrong values for fib(0) and fib(1). Option D swaps the update order incorrectly. Option A correctly handles the base case and iterates n-1 times to reach the nth Fibonacci number."
+  },
+  {
+    "id": 112,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Given a sorted list, return the index of a target value using binary search, or -1 if not found.\n\nWhich implementation is correct?\n\nA)\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nB)\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr)\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nC)\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nD)\ndef binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] > target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+    "options": {
+      "A": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+      "B": "def binary_search(arr, target):\n    lo, hi = 0, len(arr)\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+      "C": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+      "D": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] > target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1"
+    },
+    "correct_option": "A",
+    "explanation": "Option B sets hi to len(arr) causing a potential out-of-range index. Option C uses lo < hi, which can miss the target when lo equals hi. Option D swaps the comparison direction, breaking the search logic. Option A implements standard, correct binary search bounds and comparisons."
+  },
+  {
+    "id": 113,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Merge two sorted lists into one sorted list.\n\nWhich implementation is correct?\n\nA)\ndef merge_sorted(a, b):\n    result = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    result.extend(a[i:])\n    result.extend(b[j:])\n    return result\n\nB)\ndef merge_sorted(a, b):\n    result = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    return result\n\nC)\ndef merge_sorted(a, b):\n    return sorted(a + b, reverse=True)\n\nD)\ndef merge_sorted(a, b):\n    result = []\n    i = j = 0\n    while i < len(a) or j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    return result",
+    "options": {
+      "A": "def merge_sorted(a, b):\n    result = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    result.extend(a[i:])\n    result.extend(b[j:])\n    return result",
+      "B": "def merge_sorted(a, b):\n    result = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    return result",
+      "C": "def merge_sorted(a, b):\n    return sorted(a + b, reverse=True)",
+      "D": "def merge_sorted(a, b):\n    result = []\n    i = j = 0\n    while i < len(a) or j < len(b):\n        if a[i] <= b[j]:\n            result.append(a[i])\n            i += 1\n        else:\n            result.append(b[j])\n            j += 1\n    return result"
+    },
+    "correct_option": "A",
+    "explanation": "Option B forgets to append the leftover elements from whichever list wasn't exhausted. Option C sorts in descending order instead of ascending. Option D uses 'or' in the loop condition, causing an IndexError once one list is exhausted. Option A correctly merges and appends any remaining elements."
+  },
+  {
+    "id": 114,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Remove all duplicate elements from a list while preserving the original order.\n\nWhich implementation is correct?\n\nA)\ndef dedupe(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        if n not in seen:\n            seen.add(n)\n            result.append(n)\n    return result\n\nB)\ndef dedupe(nums):\n    return list(set(nums))\n\nC)\ndef dedupe(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        if n not in seen:\n            result.append(n)\n    return result\n\nD)\ndef dedupe(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        seen.add(n)\n        result.append(n)\n    return result",
+    "options": {
+      "A": "def dedupe(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        if n not in seen:\n            seen.add(n)\n            result.append(n)\n    return result",
+      "B": "def dedupe(nums):\n    return list(set(nums))",
+      "C": "def dedupe(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        if n not in seen:\n            result.append(n)\n    return result",
+      "D": "def dedupe(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        seen.add(n)\n        result.append(n)\n    return result"
+    },
+    "correct_option": "A",
+    "explanation": "Option B uses set conversion which does not preserve original order. Option C never adds elements to 'seen', so duplicates aren't filtered. Option D appends every element regardless of duplication. Option A correctly tracks seen elements and preserves order."
+  },
+  {
+    "id": 115,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Return True if the input string has balanced parentheses.\n\nWhich implementation is correct?\n\nA)\ndef is_balanced(s):\n    stack = []\n    for ch in s:\n        if ch == '(':\n            stack.append(ch)\n        elif ch == ')':\n            if not stack:\n                return False\n            stack.pop()\n    return len(stack) == 0\n\nB)\ndef is_balanced(s):\n    count = 0\n    for ch in s:\n        if ch == '(':\n            count += 1\n        elif ch == ')':\n            count += 1\n    return count == 0\n\nC)\ndef is_balanced(s):\n    stack = []\n    for ch in s:\n        if ch == '(':\n            stack.append(ch)\n        elif ch == ')':\n            stack.pop()\n    return len(stack) == 0\n\nD)\ndef is_balanced(s):\n    return s.count('(') == s.count(')')",
+    "options": {
+      "A": "def is_balanced(s):\n    stack = []\n    for ch in s:\n        if ch == '(':\n            stack.append(ch)\n        elif ch == ')':\n            if not stack:\n                return False\n            stack.pop()\n    return len(stack) == 0",
+      "B": "def is_balanced(s):\n    count = 0\n    for ch in s:\n        if ch == '(':\n            count += 1\n        elif ch == ')':\n            count += 1\n    return count == 0",
+      "C": "def is_balanced(s):\n    stack = []\n    for ch in s:\n        if ch == '(':\n            stack.append(ch)\n        elif ch == ')':\n            stack.pop()\n    return len(stack) == 0",
+      "D": "def is_balanced(s):\n    return s.count('(') == s.count(')')"
+    },
+    "correct_option": "A",
+    "explanation": "Option B increments count for both parens instead of tracking balance, so it never correctly detects imbalance. Option C pops from an empty stack without a check, raising an error on inputs like ')('. Option D only checks counts, missing ordering issues like ')('. Option A correctly uses a stack and checks for premature closing brackets."
+  },
+  {
+    "id": 116,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Given a list of integers, return the second largest distinct value.\n\nWhich implementation is correct?\n\nA)\ndef second_largest(nums):\n    unique = sorted(set(nums), reverse=True)\n    return unique[1]\n\nB)\ndef second_largest(nums):\n    unique = sorted(set(nums))\n    return unique[1]\n\nC)\ndef second_largest(nums):\n    return sorted(nums, reverse=True)[1]\n\nD)\ndef second_largest(nums):\n    unique = sorted(set(nums), reverse=True)\n    return unique[0]",
+    "options": {
+      "A": "def second_largest(nums):\n    unique = sorted(set(nums), reverse=True)\n    return unique[1]",
+      "B": "def second_largest(nums):\n    unique = sorted(set(nums))\n    return unique[1]",
+      "C": "def second_largest(nums):\n    return sorted(nums, reverse=True)[1]",
+      "D": "def second_largest(nums):\n    unique = sorted(set(nums), reverse=True)\n    return unique[0]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B sorts ascending, so index 1 is the second smallest, not second largest. Option C doesn't remove duplicates, so it can return the same value twice if the largest repeats. Option D returns the largest instead of the second largest. Option A correctly dedupes, sorts descending, and picks index 1."
+  },
+  {
+    "id": 117,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Compute the greatest common divisor (GCD) of two positive integers using the Euclidean algorithm.\n\nWhich implementation is correct?\n\nA)\ndef gcd(a, b):\n    while b:\n        a, b = b, a % b\n    return a\n\nB)\ndef gcd(a, b):\n    while b:\n        a, b = b, a // b\n    return a\n\nC)\ndef gcd(a, b):\n    while a:\n        a, b = b, a % b\n    return b\n\nD)\ndef gcd(a, b):\n    while b != 0:\n        a, b = a % b, b\n    return a",
+    "options": {
+      "A": "def gcd(a, b):\n    while b:\n        a, b = b, a % b\n    return a",
+      "B": "def gcd(a, b):\n    while b:\n        a, b = b, a // b\n    return a",
+      "C": "def gcd(a, b):\n    while a:\n        a, b = b, a % b\n    return b",
+      "D": "def gcd(a, b):\n    while b != 0:\n        a, b = a % b, b\n    return a"
+    },
+    "correct_option": "A",
+    "explanation": "Option B uses integer division instead of modulo, breaking the algorithm. Option C's loop condition and return variable are mismatched, producing incorrect results. Option D swaps the update assignment order incorrectly, corrupting the recurrence. Option A implements the standard, correct Euclidean algorithm."
+  },
+  {
+    "id": 118,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Flatten a list of lists (one level deep) into a single list.\n\nWhich implementation is correct?\n\nA)\ndef flatten(nested):\n    result = []\n    for sub in nested:\n        for item in sub:\n            result.append(item)\n    return result\n\nB)\ndef flatten(nested):\n    result = []\n    for sub in nested:\n        result.append(sub)\n    return result\n\nC)\ndef flatten(nested):\n    result = []\n    for sub in nested:\n        for item in sub:\n            result = item\n    return result\n\nD)\ndef flatten(nested):\n    return nested[0]",
+    "options": {
+      "A": "def flatten(nested):\n    result = []\n    for sub in nested:\n        for item in sub:\n            result.append(item)\n    return result",
+      "B": "def flatten(nested):\n    result = []\n    for sub in nested:\n        result.append(sub)\n    return result",
+      "C": "def flatten(nested):\n    result = []\n    for sub in nested:\n        for item in sub:\n            result = item\n    return result",
+      "D": "def flatten(nested):\n    return nested[0]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B appends each sublist as-is instead of its elements, keeping nesting. Option C overwrites result on every item instead of appending. Option D just returns the first sublist. Option A correctly iterates through each sublist and appends its elements individually."
+  },
+  {
+    "id": 119,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Return the frequency count of each character in a string as a dictionary.\n\nWhich implementation is correct?\n\nA)\ndef char_freq(s):\n    freq = {}\n    for ch in s:\n        freq[ch] = freq.get(ch, 0) + 1\n    return freq\n\nB)\ndef char_freq(s):\n    freq = {}\n    for ch in s:\n        freq[ch] = 1\n    return freq\n\nC)\ndef char_freq(s):\n    freq = {}\n    for ch in set(s):\n        freq[ch] = freq.get(ch, 0) + 1\n    return freq\n\nD)\ndef char_freq(s):\n    freq = {}\n    for ch in s:\n        freq[ch] = freq.get(ch, 1) + 1\n    return freq",
+    "options": {
+      "A": "def char_freq(s):\n    freq = {}\n    for ch in s:\n        freq[ch] = freq.get(ch, 0) + 1\n    return freq",
+      "B": "def char_freq(s):\n    freq = {}\n    for ch in s:\n        freq[ch] = 1\n    return freq",
+      "C": "def char_freq(s):\n    freq = {}\n    for ch in set(s):\n        freq[ch] = freq.get(ch, 0) + 1\n    return freq",
+      "D": "def char_freq(s):\n    freq = {}\n    for ch in s:\n        freq[ch] = freq.get(ch, 1) + 1\n    return freq"
+    },
+    "correct_option": "A",
+    "explanation": "Option B always sets frequency to 1 instead of incrementing. Option C iterates over a set of unique characters, so every character's count is incorrectly capped at 1. Option D starts the default count at 1 instead of 0, inflating every count by 1. Option A correctly uses get with a default of 0 and increments per occurrence."
+  },
+  {
+    "id": 120,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Rotate a list to the left by k positions.\n\nWhich implementation is correct?\n\nA)\ndef rotate_left(lst, k):\n    k = k % len(lst)\n    return lst[k:] + lst[:k]\n\nB)\ndef rotate_left(lst, k):\n    return lst[k:] + lst[:k]\n\nC)\ndef rotate_left(lst, k):\n    k = k % len(lst)\n    return lst[:k] + lst[k:]\n\nD)\ndef rotate_left(lst, k):\n    k = k % len(lst)\n    return lst[-k:] + lst[:-k]",
+    "options": {
+      "A": "def rotate_left(lst, k):\n    k = k % len(lst)\n    return lst[k:] + lst[:k]",
+      "B": "def rotate_left(lst, k):\n    return lst[k:] + lst[:k]",
+      "C": "def rotate_left(lst, k):\n    k = k % len(lst)\n    return lst[:k] + lst[k:]",
+      "D": "def rotate_left(lst, k):\n    k = k % len(lst)\n    return lst[-k:] + lst[:-k]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B fails to handle k values larger than the list length, causing an IndexError-free but incorrect (empty) slice for large k, and errors for negative wraparound. Option C returns the list unchanged since concatenating the two complementary slices reconstructs the original order. Option D rotates to the right rather than the left. Option A correctly normalizes k with modulo and slices to rotate left."
+  },
+  {
+    "id": 121,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Check whether a given integer n is a prime number.\n\nWhich implementation is correct?\n\nA)\ndef is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nB)\ndef is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, n):\n        if n % i == 0:\n            return True\n    return False\n\nC)\ndef is_prime(n):\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nD)\ndef is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5)):\n        if n % i == 0:\n            return False\n    return True",
+    "options": {
+      "A": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+      "B": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, n):\n        if n % i == 0:\n            return True\n    return False",
+      "C": "def is_prime(n):\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+      "D": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5)):\n        if n % i == 0:\n            return False\n    return True"
+    },
+    "correct_option": "A",
+    "explanation": "Option B returns True as soon as a divisor is found, which is backwards logic. Option C omits the n < 2 check, incorrectly classifying 0 and 1. Option D's range excludes int(n**0.5) itself, missing perfect square divisors like 9. Option A correctly checks divisibility up to and including the square root."
+  },
+  {
+    "id": 122,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Given two strings, return True if they are anagrams of each other.\n\nWhich implementation is correct?\n\nA)\ndef is_anagram(a, b):\n    return sorted(a) == sorted(b)\n\nB)\ndef is_anagram(a, b):\n    return set(a) == set(b)\n\nC)\ndef is_anagram(a, b):\n    return a == b\n\nD)\ndef is_anagram(a, b):\n    return len(a) == len(b)",
+    "options": {
+      "A": "def is_anagram(a, b):\n    return sorted(a) == sorted(b)",
+      "B": "def is_anagram(a, b):\n    return set(a) == set(b)",
+      "C": "def is_anagram(a, b):\n    return a == b",
+      "D": "def is_anagram(a, b):\n    return len(a) == len(b)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B compares unique character sets, ignoring character frequency (e.g. 'aab' and 'abb' would wrongly match). Option C checks for exact string equality, not anagram equivalence. Option D only compares lengths, ignoring actual characters. Option A correctly compares sorted character sequences."
+  },
+  {
+    "id": 123,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Find all pairs of numbers in a list that sum to a given target.\n\nWhich implementation is correct?\n\nA)\ndef find_pairs(nums, target):\n    seen = set()\n    pairs = []\n    for n in nums:\n        complement = target - n\n        if complement in seen:\n            pairs.append((complement, n))\n        seen.add(n)\n    return pairs\n\nB)\ndef find_pairs(nums, target):\n    pairs = []\n    for n in nums:\n        if n == target:\n            pairs.append((n, n))\n    return pairs\n\nC)\ndef find_pairs(nums, target):\n    seen = set()\n    pairs = []\n    for n in nums:\n        if n in seen:\n            pairs.append((n, n))\n        seen.add(n)\n    return pairs\n\nD)\ndef find_pairs(nums, target):\n    pairs = []\n    for n in nums:\n        complement = target + n\n        if complement in nums:\n            pairs.append((complement, n))\n    return pairs",
+    "options": {
+      "A": "def find_pairs(nums, target):\n    seen = set()\n    pairs = []\n    for n in nums:\n        complement = target - n\n        if complement in seen:\n            pairs.append((complement, n))\n        seen.add(n)\n    return pairs",
+      "B": "def find_pairs(nums, target):\n    pairs = []\n    for n in nums:\n        if n == target:\n            pairs.append((n, n))\n    return pairs",
+      "C": "def find_pairs(nums, target):\n    seen = set()\n    pairs = []\n    for n in nums:\n        if n in seen:\n            pairs.append((n, n))\n        seen.add(n)\n    return pairs",
+      "D": "def find_pairs(nums, target):\n    pairs = []\n    for n in nums:\n        complement = target + n\n        if complement in nums:\n            pairs.append((complement, n))\n    return pairs"
+    },
+    "correct_option": "A",
+    "explanation": "Option B checks for a single number equal to the target, not a pair summing to it. Option C checks for duplicate values instead of pairs summing to target. Option D adds instead of subtracting to find the complement, which is the wrong formula. Option A correctly tracks seen numbers and checks for the needed complement."
+  },
+  {
+    "id": 124,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Given a list of words, return the longest word. If there is a tie, return the first one encountered.\n\nWhich implementation is correct?\n\nA)\ndef longest_word(words):\n    longest = words[0]\n    for w in words:\n        if len(w) > len(longest):\n            longest = w\n    return longest\n\nB)\ndef longest_word(words):\n    longest = ''\n    for w in words:\n        if len(w) >= len(longest):\n            longest = w\n    return longest\n\nC)\ndef longest_word(words):\n    return sorted(words, key=len)[0]\n\nD)\ndef longest_word(words):\n    longest = words[0]\n    for w in words:\n        if len(w) < len(longest):\n            longest = w\n    return longest",
+    "options": {
+      "A": "def longest_word(words):\n    longest = words[0]\n    for w in words:\n        if len(w) > len(longest):\n            longest = w\n    return longest",
+      "B": "def longest_word(words):\n    longest = ''\n    for w in words:\n        if len(w) >= len(longest):\n            longest = w\n    return longest",
+      "C": "def longest_word(words):\n    return sorted(words, key=len)[0]",
+      "D": "def longest_word(words):\n    longest = words[0]\n    for w in words:\n        if len(w) < len(longest):\n            longest = w\n    return longest"
+    },
+    "correct_option": "A",
+    "explanation": "Option B uses >= which replaces the first tied word with a later one of equal length, violating the tie-breaking rule. Option C sorts ascending by length and takes the shortest, not the longest. Option D's comparison is reversed, finding the shortest word. Option A correctly uses > to keep the first-encountered longest word on ties."
+  },
+  {
+    "id": 125,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Implement a function that returns the running (cumulative) sum of a list.\n\nWhich implementation is correct?\n\nA)\ndef running_sum(nums):\n    result = []\n    total = 0\n    for n in nums:\n        total += n\n        result.append(total)\n    return result\n\nB)\ndef running_sum(nums):\n    result = []\n    total = 0\n    for n in nums:\n        result.append(total)\n        total += n\n    return result\n\nC)\ndef running_sum(nums):\n    return [sum(nums) for n in nums]\n\nD)\ndef running_sum(nums):\n    result = []\n    total = 0\n    for n in nums:\n        total = n\n        result.append(total)\n    return result",
+    "options": {
+      "A": "def running_sum(nums):\n    result = []\n    total = 0\n    for n in nums:\n        total += n\n        result.append(total)\n    return result",
+      "B": "def running_sum(nums):\n    result = []\n    total = 0\n    for n in nums:\n        result.append(total)\n        total += n\n    return result",
+      "C": "def running_sum(nums):\n    return [sum(nums) for n in nums]",
+      "D": "def running_sum(nums):\n    result = []\n    total = 0\n    for n in nums:\n        total = n\n        result.append(total)\n    return result"
+    },
+    "correct_option": "A",
+    "explanation": "Option B appends the total before adding the current number, shifting all results by one position. Option C appends the full sum for every position, not the cumulative sum. Option D overwrites total each time instead of accumulating. Option A correctly updates the running total before appending it."
+  },
+  {
+    "id": 126,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement quicksort to sort a list of integers in ascending order.\n\nWhich implementation is correct?\n\nA)\ndef quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    mid = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + mid + quicksort(right)\n\nB)\ndef quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[0]\n    left = [x for x in arr if x < pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + quicksort(right)\n\nC)\ndef quicksort(arr):\n    if len(arr) == 0:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    mid = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(right) + mid + quicksort(left)\n\nD)\ndef quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x <= pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + quicksort(right)",
+    "options": {
+      "A": "def quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    mid = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + mid + quicksort(right)",
+      "B": "def quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[0]\n    left = [x for x in arr if x < pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + quicksort(right)",
+      "C": "def quicksort(arr):\n    if len(arr) == 0:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    mid = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(right) + mid + quicksort(left)",
+      "D": "def quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x <= pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + quicksort(right)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B drops all elements equal to the pivot (since they're neither strictly less nor greater), losing duplicate values. Option C has an incorrect base case for empty-but-not-single-element edge handling and also concatenates right before left, producing descending order. Option D includes the pivot in 'left' via <=, causing infinite recursion since the pivot never gets isolated into its own list. Option A correctly partitions into less-than, equal, and greater-than groups and combines them in order."
+  },
+  {
+    "id": 127,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a recursive function to compute the nth Fibonacci number (fib(0)=0, fib(1)=1) with memoization.\n\nWhich implementation is correct?\n\nA)\ndef fib(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return n\n    memo[n] = fib(n - 1, memo) + fib(n - 2, memo)\n    return memo[n]\n\nB)\ndef fib(n, memo={}):\n    if n <= 1:\n        return n\n    memo[n] = fib(n - 1, memo) + fib(n - 2, memo)\n    return memo[n]\n\nC)\ndef fib(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return 1\n    memo[n] = fib(n - 1, memo) + fib(n - 2, memo)\n    return memo[n]\n\nD)\ndef fib(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return n\n    memo[n] = fib(n - 1, memo) + fib(n - 1, memo)\n    return memo[n]",
+    "options": {
+      "A": "def fib(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return n\n    memo[n] = fib(n - 1, memo) + fib(n - 2, memo)\n    return memo[n]",
+      "B": "def fib(n, memo={}):\n    if n <= 1:\n        return n\n    memo[n] = fib(n - 1, memo) + fib(n - 2, memo)\n    return memo[n]",
+      "C": "def fib(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return 1\n    memo[n] = fib(n - 1, memo) + fib(n - 2, memo)\n    return memo[n]",
+      "D": "def fib(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return n\n    memo[n] = fib(n - 1, memo) + fib(n - 1, memo)\n    return memo[n]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B never checks the memo cache before recursing, defeating the purpose of memoization though it still works correctly, but it produces redundant recomputation before caching -- more critically, it does not check memo at the start, which for repeated top-level calls with a fresh path can be fine, but it fails to leverage cached subcalls check consistently. Option C returns 1 for fib(1) which is correct but returns 1 for fib(0) as well, which is wrong since fib(0) should be 0. Option D calls fib(n-1) twice instead of fib(n-1) and fib(n-2), producing incorrect values. Option A correctly checks the cache, handles both base cases, and recurses properly."
+  },
+  {
+    "id": 128,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Implement a function that finds the longest common prefix among a list of strings.\n\nWhich implementation is correct?\n\nA)\ndef longest_common_prefix(strs):\n    if not strs:\n        return ''\n    prefix = strs[0]\n    for s in strs[1:]:\n        while not s.startswith(prefix):\n            prefix = prefix[:-1]\n            if not prefix:\n                return ''\n    return prefix\n\nB)\ndef longest_common_prefix(strs):\n    if not strs:\n        return ''\n    prefix = strs[0]\n    for s in strs[1:]:\n        while not prefix.startswith(s):\n            prefix = prefix[:-1]\n            if not prefix:\n                return ''\n    return prefix\n\nC)\ndef longest_common_prefix(strs):\n    prefix = strs[0]\n    for s in strs:\n        while not s.startswith(prefix):\n            prefix = prefix[1:]\n            if not prefix:\n                return ''\n    return prefix\n\nD)\ndef longest_common_prefix(strs):\n    if not strs:\n        return ''\n    return strs[0]",
+    "options": {
+      "A": "def longest_common_prefix(strs):\n    if not strs:\n        return ''\n    prefix = strs[0]\n    for s in strs[1:]:\n        while not s.startswith(prefix):\n            prefix = prefix[:-1]\n            if not prefix:\n                return ''\n    return prefix",
+      "B": "def longest_common_prefix(strs):\n    if not strs:\n        return ''\n    prefix = strs[0]\n    for s in strs[1:]:\n        while not prefix.startswith(s):\n            prefix = prefix[:-1]\n            if not prefix:\n                return ''\n    return prefix",
+      "C": "def longest_common_prefix(strs):\n    prefix = strs[0]\n    for s in strs:\n        while not s.startswith(prefix):\n            prefix = prefix[1:]\n            if not prefix:\n                return ''\n    return prefix",
+      "D": "def longest_common_prefix(strs):\n    if not strs:\n        return ''\n    return strs[0]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B has the startswith check reversed, comparing prefix against s instead of s against prefix, giving wrong results when s is shorter than prefix. Option C trims from the front of the prefix (prefix[1:]) instead of the end (prefix[:-1]), destroying the actual common prefix. Option D just returns the first string without checking others at all. Option A correctly shrinks the prefix from the end until every string starts with it."
+  },
+  {
+    "id": 129,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement binary search on a rotated sorted array to find the index of a target value.\n\nWhich implementation is correct?\n\nA)\ndef search_rotated(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        if nums[lo] <= nums[mid]:\n            if nums[lo] <= target < nums[mid]:\n                hi = mid - 1\n            else:\n                lo = mid + 1\n        else:\n            if nums[mid] < target <= nums[hi]:\n                lo = mid + 1\n            else:\n                hi = mid - 1\n    return -1\n\nB)\ndef search_rotated(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        elif nums[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nC)\ndef search_rotated(nums, target):\n    for i in range(len(nums)):\n        if nums[i] == target:\n            return i\n    return None\n\nD)\ndef search_rotated(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        if nums[lo] <= nums[mid]:\n            if nums[lo] <= target < nums[mid]:\n                lo = mid + 1\n            else:\n                hi = mid - 1\n        else:\n            if nums[mid] < target <= nums[hi]:\n                hi = mid - 1\n            else:\n                lo = mid + 1\n    return -1",
+    "options": {
+      "A": "def search_rotated(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        if nums[lo] <= nums[mid]:\n            if nums[lo] <= target < nums[mid]:\n                hi = mid - 1\n            else:\n                lo = mid + 1\n        else:\n            if nums[mid] < target <= nums[hi]:\n                lo = mid + 1\n            else:\n                hi = mid - 1\n    return -1",
+      "B": "def search_rotated(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        elif nums[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+      "C": "def search_rotated(nums, target):\n    for i in range(len(nums)):\n        if nums[i] == target:\n            return i\n    return None",
+      "D": "def search_rotated(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        if nums[lo] <= nums[mid]:\n            if nums[lo] <= target < nums[mid]:\n                lo = mid + 1\n            else:\n                hi = mid - 1\n        else:\n            if nums[mid] < target <= nums[hi]:\n                hi = mid - 1\n            else:\n                lo = mid + 1\n    return -1"
+    },
+    "correct_option": "A",
+    "explanation": "Option B applies plain binary search logic, which fails on rotated arrays since the sortedness assumption breaks. Option C works but only via linear scan and returns None instead of -1 for 'not found', not matching the expected contract, and doesn't leverage binary search as required conceptually. Option D swaps the lo/hi updates within each branch, inverting the search direction and producing incorrect results. Option A correctly identifies which half is properly sorted and narrows the search accordingly."
+  },
+  {
+    "id": 130,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a function that computes the edit distance (Levenshtein distance) between two strings using dynamic programming.\n\nWhich implementation is correct?\n\nA)\ndef edit_distance(a, b):\n    m, n = len(a), len(b)\n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    for i in range(m + 1):\n        dp[i][0] = i\n    for j in range(n + 1):\n        dp[0][j] = j\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            if a[i - 1] == b[j - 1]:\n                dp[i][j] = dp[i - 1][j - 1]\n            else:\n                dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1])\n    return dp[m][n]\n\nB)\ndef edit_distance(a, b):\n    m, n = len(a), len(b)\n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            if a[i - 1] == b[j - 1]:\n                dp[i][j] = dp[i - 1][j - 1]\n            else:\n                dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1])\n    return dp[m][n]\n\nC)\ndef edit_distance(a, b):\n    m, n = len(a), len(b)\n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    for i in range(m + 1):\n        dp[i][0] = i\n    for j in range(n + 1):\n        dp[0][j] = j\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1])\n    return dp[m][n]\n\nD)\ndef edit_distance(a, b):\n    return abs(len(a) - len(b))",
+    "options": {
+      "A": "def edit_distance(a, b):\n    m, n = len(a), len(b)\n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    for i in range(m + 1):\n        dp[i][0] = i\n    for j in range(n + 1):\n        dp[0][j] = j\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            if a[i - 1] == b[j - 1]:\n                dp[i][j] = dp[i - 1][j - 1]\n            else:\n                dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1])\n    return dp[m][n]",
+      "B": "def edit_distance(a, b):\n    m, n = len(a), len(b)\n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            if a[i - 1] == b[j - 1]:\n                dp[i][j] = dp[i - 1][j - 1]\n            else:\n                dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1])\n    return dp[m][n]",
+      "C": "def edit_distance(a, b):\n    m, n = len(a), len(b)\n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    for i in range(m + 1):\n        dp[i][0] = i\n    for j in range(n + 1):\n        dp[0][j] = j\n    for i in range(1, m + 1):\n        for j in range(1, n + 1):\n            dp[i][j] = 1 + min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1])\n    return dp[m][n]",
+      "D": "def edit_distance(a, b):\n    return abs(len(a) - len(b))"
+    },
+    "correct_option": "A",
+    "explanation": "Option B skips initializing the base-case row and column (dp[i][0] and dp[0][j]), producing incorrect results for empty-prefix cases. Option C forgets to check if characters match, always adding 1 even when a[i-1] == b[j-1], overcounting edits. Option D just returns the length difference, ignoring actual character-level edits. Option A correctly initializes base cases and applies the standard recurrence, checking for character matches."
+  },
+  {
+    "id": 131,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Implement a function that finds all subsets (the power set) of a given list.\n\nWhich implementation is correct?\n\nA)\ndef power_set(lst):\n    result = [[]]\n    for item in lst:\n        result += [subset + [item] for subset in result]\n    return result\n\nB)\ndef power_set(lst):\n    result = []\n    for item in lst:\n        result += [subset + [item] for subset in result]\n    return result\n\nC)\ndef power_set(lst):\n    result = [[]]\n    for item in lst:\n        result = [subset + [item] for subset in result]\n    return result\n\nD)\ndef power_set(lst):\n    return [lst]",
+    "options": {
+      "A": "def power_set(lst):\n    result = [[]]\n    for item in lst:\n        result += [subset + [item] for subset in result]\n    return result",
+      "B": "def power_set(lst):\n    result = []\n    for item in lst:\n        result += [subset + [item] for subset in result]\n    return result",
+      "C": "def power_set(lst):\n    result = [[]]\n    for item in lst:\n        result = [subset + [item] for subset in result]\n    return result",
+      "D": "def power_set(lst):\n    return [lst]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B starts with an empty result list, so no subsets are ever generated since there's nothing to extend. Option C overwrites result instead of extending it, losing all previously generated subsets each iteration. Option D just returns the whole list wrapped in a list, not the power set. Option A correctly starts with the empty subset and doubles the result by adding the new item to each existing subset."
+  },
+  {
+    "id": 132,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Implement a function to check whether a binary tree (given as nested tuples (value, left, right) or None) is height-balanced.\n\nWhich implementation is correct?\n\nA)\ndef height(node):\n    if node is None:\n        return 0\n    return 1 + max(height(node[1]), height(node[2]))\n\ndef is_balanced(node):\n    if node is None:\n        return True\n    lh, rh = height(node[1]), height(node[2])\n    return abs(lh - rh) <= 1 and is_balanced(node[1]) and is_balanced(node[2])\n\nB)\ndef height(node):\n    if node is None:\n        return 0\n    return 1 + max(height(node[1]), height(node[2]))\n\ndef is_balanced(node):\n    if node is None:\n        return True\n    lh, rh = height(node[1]), height(node[2])\n    return abs(lh - rh) <= 1\n\nC)\ndef height(node):\n    if node is None:\n        return 0\n    return max(height(node[1]), height(node[2]))\n\ndef is_balanced(node):\n    if node is None:\n        return True\n    lh, rh = height(node[1]), height(node[2])\n    return abs(lh - rh) <= 1 and is_balanced(node[1]) and is_balanced(node[2])\n\nD)\ndef is_balanced(node):\n    return True",
+    "options": {
+      "A": "def height(node):\n    if node is None:\n        return 0\n    return 1 + max(height(node[1]), height(node[2]))\n\ndef is_balanced(node):\n    if node is None:\n        return True\n    lh, rh = height(node[1]), height(node[2])\n    return abs(lh - rh) <= 1 and is_balanced(node[1]) and is_balanced(node[2])",
+      "B": "def height(node):\n    if node is None:\n        return 0\n    return 1 + max(height(node[1]), height(node[2]))\n\ndef is_balanced(node):\n    if node is None:\n        return True\n    lh, rh = height(node[1]), height(node[2])\n    return abs(lh - rh) <= 1",
+      "C": "def height(node):\n    if node is None:\n        return 0\n    return max(height(node[1]), height(node[2]))\n\ndef is_balanced(node):\n    if node is None:\n        return True\n    lh, rh = height(node[1]), height(node[2])\n    return abs(lh - rh) <= 1 and is_balanced(node[1]) and is_balanced(node[2])",
+      "D": "def is_balanced(node):\n    return True"
+    },
+    "correct_option": "A",
+    "explanation": "Option B only checks the balance condition at the root, not recursively for every subtree, so an imbalance deeper in the tree would be missed. Option C's height function forgets to add 1 for the current node, producing incorrect height values. Option D always returns True regardless of the tree's actual structure. Option A correctly computes heights recursively and checks the balance condition at every node."
+  },
+  {
+    "id": 133,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Implement a function that returns True if a given list represents a valid binary search tree traversal producing a strictly increasing in-order sequence, given the list is the in-order traversal itself.\n\nWhich implementation is correct?\n\nA)\ndef is_valid_bst_inorder(values):\n    for i in range(1, len(values)):\n        if values[i] <= values[i - 1]:\n            return False\n    return True\n\nB)\ndef is_valid_bst_inorder(values):\n    for i in range(1, len(values)):\n        if values[i] < values[i - 1]:\n            return False\n    return True\n\nC)\ndef is_valid_bst_inorder(values):\n    return values == sorted(values, reverse=True)\n\nD)\ndef is_valid_bst_inorder(values):\n    for i in range(0, len(values) - 1):\n        if values[i] <= values[i + 1]:\n            return False\n    return True",
+    "options": {
+      "A": "def is_valid_bst_inorder(values):\n    for i in range(1, len(values)):\n        if values[i] <= values[i - 1]:\n            return False\n    return True",
+      "B": "def is_valid_bst_inorder(values):\n    for i in range(1, len(values)):\n        if values[i] < values[i - 1]:\n            return False\n    return True",
+      "C": "def is_valid_bst_inorder(values):\n    return values == sorted(values, reverse=True)",
+      "D": "def is_valid_bst_inorder(values):\n    for i in range(0, len(values) - 1):\n        if values[i] <= values[i + 1]:\n            return False\n    return True"
+    },
+    "correct_option": "A",
+    "explanation": "Option B allows equal adjacent values (uses < instead of <=), but a valid BST in-order traversal must be strictly increasing with no duplicates. Option C checks for descending order rather than ascending order. Option D's condition is inverted, returning False for correctly increasing sequences. Option A correctly requires strictly increasing values throughout the sequence."
+  },
+  {
+    "id": 134,
+    "category": "HumanEval",
+    "difficulty": "Medium",
+    "question": "Implement a function to detect a cycle in a singly linked list (nodes have a .next attribute), returning True if a cycle exists.\n\nWhich implementation is correct?\n\nA)\ndef has_cycle(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next\n        fast = fast.next.next\n        if slow == fast:\n            return True\n    return False\n\nB)\ndef has_cycle(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next\n        fast = fast.next\n        if slow == fast:\n            return True\n    return False\n\nC)\ndef has_cycle(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next.next\n        fast = fast.next\n        if slow == fast:\n            return True\n    return False\n\nD)\ndef has_cycle(head):\n    visited = 0\n    node = head\n    while node:\n        visited += 1\n        node = node.next\n        if visited > 1000000:\n            return False\n    return True",
+    "options": {
+      "A": "def has_cycle(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next\n        fast = fast.next.next\n        if slow == fast:\n            return True\n    return False",
+      "B": "def has_cycle(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next\n        fast = fast.next\n        if slow == fast:\n            return True\n    return False",
+      "C": "def has_cycle(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next.next\n        fast = fast.next\n        if slow == fast:\n            return True\n    return False",
+      "D": "def has_cycle(head):\n    visited = 0\n    node = head\n    while node:\n        visited += 1\n        node = node.next\n        if visited > 1000000:\n            return False\n    return True"
+    },
+    "correct_option": "A",
+    "explanation": "Option B moves fast at the same speed as slow (one step), so they'll never 'lap' each other to detect a cycle correctly in all cases. Option C swaps which pointer moves faster, incorrectly advancing slow by two steps and fast by one. Option D uses an arbitrary iteration cap instead of proper cycle detection, which is unreliable and not a real algorithm. Option A correctly implements Floyd's cycle detection with slow and fast pointers."
+  },
+  {
+    "id": 135,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a function that returns the k most frequent elements in a list.\n\nWhich implementation is correct?\n\nA)\ndef top_k_frequent(nums, k):\n    from collections import Counter\n    counts = Counter(nums)\n    return [item for item, _ in counts.most_common(k)]\n\nB)\ndef top_k_frequent(nums, k):\n    from collections import Counter\n    counts = Counter(nums)\n    return [item for item, _ in counts.most_common()][:k-1]\n\nC)\ndef top_k_frequent(nums, k):\n    return sorted(set(nums))[:k]\n\nD)\ndef top_k_frequent(nums, k):\n    from collections import Counter\n    counts = Counter(nums)\n    return list(counts.keys())[:k]",
+    "options": {
+      "A": "def top_k_frequent(nums, k):\n    from collections import Counter\n    counts = Counter(nums)\n    return [item for item, _ in counts.most_common(k)]",
+      "B": "def top_k_frequent(nums, k):\n    from collections import Counter\n    counts = Counter(nums)\n    return [item for item, _ in counts.most_common()][:k-1]",
+      "C": "def top_k_frequent(nums, k):\n    return sorted(set(nums))[:k]",
+      "D": "def top_k_frequent(nums, k):\n    from collections import Counter\n    counts = Counter(nums)\n    return list(counts.keys())[:k]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B slices with an off-by-one error, [:k-1], returning one fewer element than requested. Option C sorts values numerically instead of by frequency, ignoring how often each element appears. Option D takes the first k keys in insertion order rather than sorting by frequency. Option A correctly uses Counter.most_common(k) to get the k most frequent items."
+  },
+  {
+    "id": 136,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a function that computes the maximum sum of any contiguous subarray (Kadane's algorithm).\n\nWhich implementation is correct?\n\nA)\ndef max_subarray_sum(nums):\n    max_ending_here = max_so_far = nums[0]\n    for n in nums[1:]:\n        max_ending_here = max(n, max_ending_here + n)\n        max_so_far = max(max_so_far, max_ending_here)\n    return max_so_far\n\nB)\ndef max_subarray_sum(nums):\n    max_ending_here = max_so_far = 0\n    for n in nums:\n        max_ending_here = max(n, max_ending_here + n)\n        max_so_far = max(max_so_far, max_ending_here)\n    return max_so_far\n\nC)\ndef max_subarray_sum(nums):\n    max_ending_here = max_so_far = nums[0]\n    for n in nums[1:]:\n        max_ending_here = max_ending_here + n\n        max_so_far = max(max_so_far, max_ending_here)\n    return max_so_far\n\nD)\ndef max_subarray_sum(nums):\n    return max(nums)",
+    "options": {
+      "A": "def max_subarray_sum(nums):\n    max_ending_here = max_so_far = nums[0]\n    for n in nums[1:]:\n        max_ending_here = max(n, max_ending_here + n)\n        max_so_far = max(max_so_far, max_ending_here)\n    return max_so_far",
+      "B": "def max_subarray_sum(nums):\n    max_ending_here = max_so_far = 0\n    for n in nums:\n        max_ending_here = max(n, max_ending_here + n)\n        max_so_far = max(max_so_far, max_ending_here)\n    return max_so_far",
+      "C": "def max_subarray_sum(nums):\n    max_ending_here = max_so_far = nums[0]\n    for n in nums[1:]:\n        max_ending_here = max_ending_here + n\n        max_so_far = max(max_so_far, max_ending_here)\n    return max_so_far",
+      "D": "def max_subarray_sum(nums):\n    return max(nums)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B initializes both trackers to 0, which fails for arrays containing all negative numbers (the correct answer should be the least-negative single element). Option C never resets max_ending_here to start fresh at the current element, so it doesn't correctly discard a negative running sum. Option D just returns the maximum single element, ignoring the possibility of a larger contiguous sum. Option A correctly implements Kadane's algorithm with proper initialization and the max(n, running+n) reset logic."
+  },
+  {
+    "id": 137,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a function that performs matrix multiplication of two 2D lists (matrices) A and B.\n\nWhich implementation is correct?\n\nA)\ndef matmul(A, B):\n    rows_a, cols_a = len(A), len(A[0])\n    rows_b, cols_b = len(B), len(B[0])\n    result = [[0] * cols_b for _ in range(rows_a)]\n    for i in range(rows_a):\n        for j in range(cols_b):\n            for k in range(cols_a):\n                result[i][j] += A[i][k] * B[k][j]\n    return result\n\nB)\ndef matmul(A, B):\n    rows_a, cols_a = len(A), len(A[0])\n    rows_b, cols_b = len(B), len(B[0])\n    result = [[0] * cols_b for _ in range(rows_a)]\n    for i in range(rows_a):\n        for j in range(cols_b):\n            for k in range(cols_a):\n                result[i][j] = A[i][k] * B[k][j]\n    return result\n\nC)\ndef matmul(A, B):\n    rows_a, cols_a = len(A), len(A[0])\n    rows_b, cols_b = len(B), len(B[0])\n    result = [[0] * rows_a for _ in range(cols_b)]\n    for i in range(rows_a):\n        for j in range(cols_b):\n            for k in range(cols_a):\n                result[i][j] += A[i][k] * B[k][j]\n    return result\n\nD)\ndef matmul(A, B):\n    return [[a * b for a, b in zip(row_a, row_b)] for row_a, row_b in zip(A, B)]",
+    "options": {
+      "A": "def matmul(A, B):\n    rows_a, cols_a = len(A), len(A[0])\n    rows_b, cols_b = len(B), len(B[0])\n    result = [[0] * cols_b for _ in range(rows_a)]\n    for i in range(rows_a):\n        for j in range(cols_b):\n            for k in range(cols_a):\n                result[i][j] += A[i][k] * B[k][j]\n    return result",
+      "B": "def matmul(A, B):\n    rows_a, cols_a = len(A), len(A[0])\n    rows_b, cols_b = len(B), len(B[0])\n    result = [[0] * cols_b for _ in range(rows_a)]\n    for i in range(rows_a):\n        for j in range(cols_b):\n            for k in range(cols_a):\n                result[i][j] = A[i][k] * B[k][j]\n    return result",
+      "C": "def matmul(A, B):\n    rows_a, cols_a = len(A), len(A[0])\n    rows_b, cols_b = len(B), len(B[0])\n    result = [[0] * rows_a for _ in range(cols_b)]\n    for i in range(rows_a):\n        for j in range(cols_b):\n            for k in range(cols_a):\n                result[i][j] += A[i][k] * B[k][j]\n    return result",
+      "D": "def matmul(A, B):\n    return [[a * b for a, b in zip(row_a, row_b)] for row_a, row_b in zip(A, B)]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B overwrites result[i][j] on each k iteration instead of accumulating the sum, so only the last term survives. Option C creates a result matrix with swapped/incorrect dimensions, causing index errors or wrong shape. Option D performs elementwise multiplication rather than proper matrix multiplication with dot products. Option A correctly accumulates the dot product sum across the shared dimension."
+  },
+  {
+    "id": 138,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a function that finds the median of two sorted lists of possibly different lengths, combined.\n\nWhich implementation is correct?\n\nA)\ndef find_median(a, b):\n    merged = sorted(a + b)\n    n = len(merged)\n    mid = n // 2\n    if n % 2 == 0:\n        return (merged[mid - 1] + merged[mid]) / 2\n    return merged[mid]\n\nB)\ndef find_median(a, b):\n    merged = sorted(a + b)\n    n = len(merged)\n    mid = n // 2\n    return merged[mid]\n\nC)\ndef find_median(a, b):\n    merged = a + b\n    n = len(merged)\n    mid = n // 2\n    if n % 2 == 0:\n        return (merged[mid - 1] + merged[mid]) / 2\n    return merged[mid]\n\nD)\ndef find_median(a, b):\n    merged = sorted(a + b)\n    return merged[len(merged) // 2 - 1]",
+    "options": {
+      "A": "def find_median(a, b):\n    merged = sorted(a + b)\n    n = len(merged)\n    mid = n // 2\n    if n % 2 == 0:\n        return (merged[mid - 1] + merged[mid]) / 2\n    return merged[mid]",
+      "B": "def find_median(a, b):\n    merged = sorted(a + b)\n    n = len(merged)\n    mid = n // 2\n    return merged[mid]",
+      "C": "def find_median(a, b):\n    merged = a + b\n    n = len(merged)\n    mid = n // 2\n    if n % 2 == 0:\n        return (merged[mid - 1] + merged[mid]) / 2\n    return merged[mid]",
+      "D": "def find_median(a, b):\n    merged = sorted(a + b)\n    return merged[len(merged) // 2 - 1]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B always returns the upper-middle element even for even-length lists, ignoring the need to average the two middle values. Option C forgets to sort the merged list before finding the median, so the result depends on arbitrary input ordering. Option D always uses the lower-middle index, which is wrong for odd-length lists (off by one). Option A correctly sorts and handles both even and odd total lengths."
+  },
+  {
+    "id": 139,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement depth-first search (DFS) traversal of a graph represented as an adjacency list, starting from a given node, returning the order of visited nodes.\n\nWhich implementation is correct?\n\nA)\ndef dfs(graph, start):\n    visited = []\n    stack = [start]\n    while stack:\n        node = stack.pop()\n        if node not in visited:\n            visited.append(node)\n            for neighbor in reversed(graph.get(node, [])):\n                stack.append(neighbor)\n    return visited\n\nB)\ndef dfs(graph, start):\n    visited = []\n    queue = [start]\n    while queue:\n        node = queue.pop(0)\n        if node not in visited:\n            visited.append(node)\n            for neighbor in graph.get(node, []):\n                queue.append(neighbor)\n    return visited\n\nC)\ndef dfs(graph, start):\n    visited = []\n    stack = [start]\n    while stack:\n        node = stack.pop()\n        visited.append(node)\n        for neighbor in graph.get(node, []):\n            stack.append(neighbor)\n    return visited\n\nD)\ndef dfs(graph, start):\n    return list(graph.keys())",
+    "options": {
+      "A": "def dfs(graph, start):\n    visited = []\n    stack = [start]\n    while stack:\n        node = stack.pop()\n        if node not in visited:\n            visited.append(node)\n            for neighbor in reversed(graph.get(node, [])):\n                stack.append(neighbor)\n    return visited",
+      "B": "def dfs(graph, start):\n    visited = []\n    queue = [start]\n    while queue:\n        node = queue.pop(0)\n        if node not in visited:\n            visited.append(node)\n            for neighbor in graph.get(node, []):\n                queue.append(neighbor)\n    return visited",
+      "C": "def dfs(graph, start):\n    visited = []\n    stack = [start]\n    while stack:\n        node = stack.pop()\n        visited.append(node)\n        for neighbor in graph.get(node, []):\n            stack.append(neighbor)\n    return visited",
+      "D": "def dfs(graph, start):\n    return list(graph.keys())"
+    },
+    "correct_option": "A",
+    "explanation": "Option B uses a queue with pop(0), which implements breadth-first search, not depth-first search. Option C never checks if a node was already visited before appending, causing duplicate visits and infinite loops on cyclic graphs. Option D just returns all graph nodes without any actual traversal. Option A correctly uses a stack (LIFO) with a visited check to perform proper DFS."
+  },
+  {
+    "id": 140,
+    "category": "HumanEval",
+    "difficulty": "Hard",
+    "question": "Implement a function that checks if a string of brackets containing '()', '[]', and '{}' is validly matched and nested.\n\nWhich implementation is correct?\n\nA)\ndef is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n    return not stack\n\nB)\ndef is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            stack.pop()\n    return not stack\n\nC)\ndef is_valid_brackets(s):\n    return s.count('(') == s.count(')') and s.count('[') == s.count(']') and s.count('{') == s.count('}')\n\nD)\ndef is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() == pairs[ch]:\n                return False\n    return not stack",
+    "options": {
+      "A": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n    return not stack",
+      "B": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            stack.pop()\n    return not stack",
+      "C": "def is_valid_brackets(s):\n    return s.count('(') == s.count(')') and s.count('[') == s.count(']') and s.count('{') == s.count('}')",
+      "D": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() == pairs[ch]:\n                return False\n    return not stack"
+    },
+    "correct_option": "A",
+    "explanation": "Option B pops without checking if the stack is empty first (crashes on inputs like ']') and doesn't verify the popped bracket actually matches, so mismatched types like '([)]' would incorrectly pass. Option C only checks counts, missing improper nesting and ordering issues like '([)]'. Option D inverts the match check, returning False when brackets DO match correctly. Option A correctly uses a stack, checks for empty stack before popping, and verifies matching pairs."
+  },
+  {
+    "id": 141,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a list of integers, return True if the list is sorted in non-decreasing order.\n\nWhich implementation is correct?\n\nA)\ndef is_sorted(nums):\n    for i in range(len(nums) - 1):\n        if nums[i] > nums[i + 1]:\n            return False\n    return True\n\nB)\ndef is_sorted(nums):\n    for i in range(len(nums)):\n        if nums[i] > nums[i + 1]:\n            return False\n    return True\n\nC)\ndef is_sorted(nums):\n    for i in range(len(nums) - 1):\n        if nums[i] >= nums[i + 1]:\n            return False\n    return True\n\nD)\ndef is_sorted(nums):\n    return nums == nums[::-1]",
+    "options": {
+      "A": "def is_sorted(nums):\n    for i in range(len(nums) - 1):\n        if nums[i] > nums[i + 1]:\n            return False\n    return True",
+      "B": "def is_sorted(nums):\n    for i in range(len(nums)):\n        if nums[i] > nums[i + 1]:\n            return False\n    return True",
+      "C": "def is_sorted(nums):\n    for i in range(len(nums) - 1):\n        if nums[i] >= nums[i + 1]:\n            return False\n    return True",
+      "D": "def is_sorted(nums):\n    return nums == nums[::-1]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B iterates one index too far, causing an IndexError on the last element. Option C rejects equal adjacent elements, incorrectly failing for lists with duplicates in non-decreasing order. Option D checks if the list equals its own reverse, which only detects palindromic lists, not sortedness. Option A correctly iterates within bounds and allows equal adjacent values."
+  },
+  {
+    "id": 142,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a list of numbers, return a new list with each element replaced by the average of itself and its immediate neighbors (edge elements average with only their one neighbor).\n\nWhich implementation is correct?\n\nA)\ndef smooth(nums):\n    result = []\n    n = len(nums)\n    for i in range(n):\n        neighbors = [nums[i]]\n        if i > 0:\n            neighbors.append(nums[i - 1])\n        if i < n - 1:\n            neighbors.append(nums[i + 1])\n        result.append(sum(neighbors) / len(neighbors))\n    return result\n\nB)\ndef smooth(nums):\n    result = []\n    n = len(nums)\n    for i in range(n):\n        result.append((nums[i - 1] + nums[i] + nums[i + 1]) / 3)\n    return result\n\nC)\ndef smooth(nums):\n    result = []\n    n = len(nums)\n    for i in range(n):\n        neighbors = [nums[i]]\n        if i > 0:\n            neighbors.append(nums[i - 1])\n        if i < n - 1:\n            neighbors.append(nums[i + 1])\n        result.append(sum(neighbors))\n    return result\n\nD)\ndef smooth(nums):\n    return [nums[i] for i in range(len(nums))]",
+    "options": {
+      "A": "def smooth(nums):\n    result = []\n    n = len(nums)\n    for i in range(n):\n        neighbors = [nums[i]]\n        if i > 0:\n            neighbors.append(nums[i - 1])\n        if i < n - 1:\n            neighbors.append(nums[i + 1])\n        result.append(sum(neighbors) / len(neighbors))\n    return result",
+      "B": "def smooth(nums):\n    result = []\n    n = len(nums)\n    for i in range(n):\n        result.append((nums[i - 1] + nums[i] + nums[i + 1]) / 3)\n    return result",
+      "C": "def smooth(nums):\n    result = []\n    n = len(nums)\n    for i in range(n):\n        neighbors = [nums[i]]\n        if i > 0:\n            neighbors.append(nums[i - 1])\n        if i < n - 1:\n            neighbors.append(nums[i + 1])\n        result.append(sum(neighbors))\n    return result",
+      "D": "def smooth(nums):\n    return [nums[i] for i in range(len(nums))]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B accesses nums[i+1] on the last index, causing an IndexError, and also wraps incorrectly at index 0 using negative indexing instead of handling edges. Option C forgets to divide by the count of neighbors, returning sums instead of averages. Option D just returns the original list unchanged. Option A correctly handles edge cases by only including valid neighbors and dividing by their count."
+  },
+  {
+    "id": 143,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a string, return the first non-repeating character, or None if every character repeats.\n\nWhich implementation is correct?\n\nA)\ndef first_unique_char(s):\n    from collections import Counter\n    counts = Counter(s)\n    for ch in s:\n        if counts[ch] == 1:\n            return ch\n    return None\n\nB)\ndef first_unique_char(s):\n    from collections import Counter\n    counts = Counter(s)\n    for ch in s:\n        if counts[ch] > 1:\n            return ch\n    return None\n\nC)\ndef first_unique_char(s):\n    from collections import Counter\n    counts = Counter(s)\n    for ch in set(s):\n        if counts[ch] == 1:\n            return ch\n    return None\n\nD)\ndef first_unique_char(s):\n    return s[0] if s else None",
+    "options": {
+      "A": "def first_unique_char(s):\n    from collections import Counter\n    counts = Counter(s)\n    for ch in s:\n        if counts[ch] == 1:\n            return ch\n    return None",
+      "B": "def first_unique_char(s):\n    from collections import Counter\n    counts = Counter(s)\n    for ch in s:\n        if counts[ch] > 1:\n            return ch\n    return None",
+      "C": "def first_unique_char(s):\n    from collections import Counter\n    counts = Counter(s)\n    for ch in set(s):\n        if counts[ch] == 1:\n            return ch\n    return None",
+      "D": "def first_unique_char(s):\n    return s[0] if s else None"
+    },
+    "correct_option": "A",
+    "explanation": "Option B's condition is inverted, returning the first repeating character rather than the first non-repeating one. Option C iterates over a set, which does not preserve original string order, so it may not return the first occurring unique character. Option D just returns the first character regardless of whether it repeats. Option A correctly counts occurrences and scans in original order for the first character with count 1."
+  },
+  {
+    "id": 144,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given two lists of equal length representing x and y coordinates, compute the Euclidean distance between the first and last point.\n\nWhich implementation is correct?\n\nA)\ndef endpoint_distance(xs, ys):\n    dx = xs[-1] - xs[0]\n    dy = ys[-1] - ys[0]\n    return (dx ** 2 + dy ** 2) ** 0.5\n\nB)\ndef endpoint_distance(xs, ys):\n    dx = xs[-1] - xs[0]\n    dy = ys[-1] - ys[0]\n    return dx ** 2 + dy ** 2\n\nC)\ndef endpoint_distance(xs, ys):\n    dx = xs[0] - xs[-1]\n    dy = ys[-1] - ys[0]\n    return (dx ** 2 - dy ** 2) ** 0.5\n\nD)\ndef endpoint_distance(xs, ys):\n    return abs(xs[-1] - xs[0]) + abs(ys[-1] - ys[0])",
+    "options": {
+      "A": "def endpoint_distance(xs, ys):\n    dx = xs[-1] - xs[0]\n    dy = ys[-1] - ys[0]\n    return (dx ** 2 + dy ** 2) ** 0.5",
+      "B": "def endpoint_distance(xs, ys):\n    dx = xs[-1] - xs[0]\n    dy = ys[-1] - ys[0]\n    return dx ** 2 + dy ** 2",
+      "C": "def endpoint_distance(xs, ys):\n    dx = xs[0] - xs[-1]\n    dy = ys[-1] - ys[0]\n    return (dx ** 2 - dy ** 2) ** 0.5",
+      "D": "def endpoint_distance(xs, ys):\n    return abs(xs[-1] - xs[0]) + abs(ys[-1] - ys[0])"
+    },
+    "correct_option": "A",
+    "explanation": "Option B forgets to take the square root, returning the squared distance instead of the actual Euclidean distance. Option C incorrectly subtracts dy squared instead of adding it, which is not the Euclidean distance formula and can produce a negative value under the root. Option D computes Manhattan distance, not Euclidean distance. Option A correctly applies the Euclidean distance formula with the square root."
+  },
+  {
+    "id": 145,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a list of integers, return True if there exists a subarray (contiguous) of at least two elements whose sum equals zero.\n\nWhich implementation is correct?\n\nA)\ndef has_zero_sum_subarray(nums):\n    for start in range(len(nums)):\n        total = 0\n        for end in range(start, len(nums)):\n            total += nums[end]\n            if end > start and total == 0:\n                return True\n    return False\n\nB)\ndef has_zero_sum_subarray(nums):\n    for start in range(len(nums)):\n        total = 0\n        for end in range(start, len(nums)):\n            total += nums[end]\n            if total == 0:\n                return True\n    return False\n\nC)\ndef has_zero_sum_subarray(nums):\n    return sum(nums) == 0\n\nD)\ndef has_zero_sum_subarray(nums):\n    for start in range(len(nums)):\n        total = 0\n        for end in range(start, len(nums) - 1):\n            total += nums[end]\n            if end > start and total == 0:\n                return True\n    return False",
+    "options": {
+      "A": "def has_zero_sum_subarray(nums):\n    for start in range(len(nums)):\n        total = 0\n        for end in range(start, len(nums)):\n            total += nums[end]\n            if end > start and total == 0:\n                return True\n    return False",
+      "B": "def has_zero_sum_subarray(nums):\n    for start in range(len(nums)):\n        total = 0\n        for end in range(start, len(nums)):\n            total += nums[end]\n            if total == 0:\n                return True\n    return False",
+      "C": "def has_zero_sum_subarray(nums):\n    return sum(nums) == 0",
+      "D": "def has_zero_sum_subarray(nums):\n    for start in range(len(nums)):\n        total = 0\n        for end in range(start, len(nums) - 1):\n            total += nums[end]\n            if end > start and total == 0:\n                return True\n    return False"
+    },
+    "correct_option": "A",
+    "explanation": "Option B allows single-element subarrays (where end == start) to count, incorrectly returning True for a single zero element even though the requirement is at least two elements. Option C only checks if the entire array sums to zero, missing all other possible subarrays. Option D's inner range excludes the last index, so it misses subarrays that extend to the end of the list. Option A correctly requires end > start (at least two elements) and checks all contiguous subarrays."
+  },
+  {
+    "id": 146,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a list of strings, group anagrams together and return a list of groups.\n\nWhich implementation is correct?\n\nA)\ndef group_anagrams(words):\n    groups = {}\n    for w in words:\n        key = ''.join(sorted(w))\n        groups.setdefault(key, []).append(w)\n    return list(groups.values())\n\nB)\ndef group_anagrams(words):\n    groups = {}\n    for w in words:\n        key = w\n        groups.setdefault(key, []).append(w)\n    return list(groups.values())\n\nC)\ndef group_anagrams(words):\n    groups = {}\n    for w in words:\n        key = ''.join(sorted(w))\n        groups[key] = [w]\n    return list(groups.values())\n\nD)\ndef group_anagrams(words):\n    return [[w] for w in words]",
+    "options": {
+      "A": "def group_anagrams(words):\n    groups = {}\n    for w in words:\n        key = ''.join(sorted(w))\n        groups.setdefault(key, []).append(w)\n    return list(groups.values())",
+      "B": "def group_anagrams(words):\n    groups = {}\n    for w in words:\n        key = w\n        groups.setdefault(key, []).append(w)\n    return list(groups.values())",
+      "C": "def group_anagrams(words):\n    groups = {}\n    for w in words:\n        key = ''.join(sorted(w))\n        groups[key] = [w]\n    return list(groups.values())",
+      "D": "def group_anagrams(words):\n    return [[w] for w in words]"
+    },
+    "correct_option": "A",
+    "explanation": "Option B uses the original word as the key instead of a sorted-letters key, so it never actually groups anagrams together (each unique spelling becomes its own group). Option C overwrites the group list on every word instead of appending, so only the last word for each key is kept. Option D just wraps every word in its own singleton list without grouping. Option A correctly uses a canonical sorted-letters key and appends to it."
+  },
+  {
+    "id": 147,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a positive integer, return True if it is a perfect square.\n\nWhich implementation is correct?\n\nA)\ndef is_perfect_square(n):\n    if n < 0:\n        return False\n    root = int(n ** 0.5)\n    return root * root == n or (root + 1) * (root + 1) == n\n\nB)\ndef is_perfect_square(n):\n    root = int(n ** 0.5)\n    return root * root == n\n\nC)\ndef is_perfect_square(n):\n    root = n ** 0.5\n    return root == int(root)\n\nD)\ndef is_perfect_square(n):\n    for i in range(n):\n        if i * i == n:\n            return True\n    return False",
+    "options": {
+      "A": "def is_perfect_square(n):\n    if n < 0:\n        return False\n    root = int(n ** 0.5)\n    return root * root == n or (root + 1) * (root + 1) == n",
+      "B": "def is_perfect_square(n):\n    root = int(n ** 0.5)\n    return root * root == n",
+      "C": "def is_perfect_square(n):\n    root = n ** 0.5\n    return root == int(root)",
+      "D": "def is_perfect_square(n):\n    for i in range(n):\n        if i * i == n:\n            return True\n    return False"
+    },
+    "correct_option": "A",
+    "explanation": "Option B looks correct in most cases but can fail due to floating-point rounding of n ** 0.5 truncating incorrectly for large perfect squares, whereas checking both root and root+1 (as in A) safely covers that edge case. Option C relies on floating point equality which is unreliable for large numbers due to precision errors. Option D works but is inefficient and, more importantly, never terminates correctly for n = 0 since range(0) is empty causing it to return False for the valid perfect square 0. Option A correctly handles floating-point rounding by double-checking the boundary case."
+  },
+  {
+    "id": 148,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a list of intervals represented as (start, end) tuples, merge all overlapping intervals and return the merged list sorted by start.\n\nWhich implementation is correct?\n\nA)\ndef merge_intervals(intervals):\n    if not intervals:\n        return []\n    intervals = sorted(intervals)\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        last_start, last_end = merged[-1]\n        if start <= last_end:\n            merged[-1] = (last_start, max(last_end, end))\n        else:\n            merged.append((start, end))\n    return merged\n\nB)\ndef merge_intervals(intervals):\n    if not intervals:\n        return []\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        last_start, last_end = merged[-1]\n        if start <= last_end:\n            merged[-1] = (last_start, max(last_end, end))\n        else:\n            merged.append((start, end))\n    return merged\n\nC)\ndef merge_intervals(intervals):\n    if not intervals:\n        return []\n    intervals = sorted(intervals)\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        last_start, last_end = merged[-1]\n        if start < last_end:\n            merged[-1] = (last_start, max(last_end, end))\n        else:\n            merged.append((start, end))\n    return merged\n\nD)\ndef merge_intervals(intervals):\n    return sorted(intervals)",
+    "options": {
+      "A": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    intervals = sorted(intervals)\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        last_start, last_end = merged[-1]\n        if start <= last_end:\n            merged[-1] = (last_start, max(last_end, end))\n        else:\n            merged.append((start, end))\n    return merged",
+      "B": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        last_start, last_end = merged[-1]\n        if start <= last_end:\n            merged[-1] = (last_start, max(last_end, end))\n        else:\n            merged.append((start, end))\n    return merged",
+      "C": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    intervals = sorted(intervals)\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        last_start, last_end = merged[-1]\n        if start < last_end:\n            merged[-1] = (last_start, max(last_end, end))\n        else:\n            merged.append((start, end))\n    return merged",
+      "D": "def merge_intervals(intervals):\n    return sorted(intervals)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B forgets to sort the intervals first, so overlap detection based on sequential comparison fails for unsorted input. Option C uses strict < instead of <=, so intervals that exactly touch (e.g., (1,3) and (3,5)) won't be merged even though they should be considered overlapping/adjacent. Option D just sorts without merging anything. Option A correctly sorts first and uses <= to properly merge touching or overlapping intervals."
+  },
+  {
+    "id": 149,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Given a string representing a mathematical expression with only non-negative integers and the operators + and -, evaluate it and return the result.\n\nWhich implementation is correct?\n\nA)\ndef evaluate(expr):\n    expr = expr.replace(' ', '')\n    total = 0\n    num = ''\n    sign = 1\n    for ch in expr + '+':\n        if ch.isdigit():\n            num += ch\n        else:\n            total += sign * int(num)\n            num = ''\n            sign = 1 if ch == '+' else -1\n    return total\n\nB)\ndef evaluate(expr):\n    expr = expr.replace(' ', '')\n    total = 0\n    num = ''\n    sign = 1\n    for ch in expr:\n        if ch.isdigit():\n            num += ch\n        else:\n            total += sign * int(num)\n            num = ''\n            sign = 1 if ch == '+' else -1\n    return total\n\nC)\ndef evaluate(expr):\n    expr = expr.replace(' ', '')\n    total = 0\n    sign = 1\n    for ch in expr:\n        if ch.isdigit():\n            total += sign * int(ch)\n        elif ch == '+':\n            sign = 1\n        else:\n            sign = -1\n    return total\n\nD)\ndef evaluate(expr):\n    return eval(expr)",
+    "options": {
+      "A": "def evaluate(expr):\n    expr = expr.replace(' ', '')\n    total = 0\n    num = ''\n    sign = 1\n    for ch in expr + '+':\n        if ch.isdigit():\n            num += ch\n        else:\n            total += sign * int(num)\n            num = ''\n            sign = 1 if ch == '+' else -1\n    return total",
+      "B": "def evaluate(expr):\n    expr = expr.replace(' ', '')\n    total = 0\n    num = ''\n    sign = 1\n    for ch in expr:\n        if ch.isdigit():\n            num += ch\n        else:\n            total += sign * int(num)\n            num = ''\n            sign = 1 if ch == '+' else -1\n    return total",
+      "C": "def evaluate(expr):\n    expr = expr.replace(' ', '')\n    total = 0\n    sign = 1\n    for ch in expr:\n        if ch.isdigit():\n            total += sign * int(ch)\n        elif ch == '+':\n            sign = 1\n        else:\n            sign = -1\n    return total",
+      "D": "def evaluate(expr):\n    return eval(expr)"
+    },
+    "correct_option": "A",
+    "explanation": "Option B never processes the final accumulated number because the loop ends before flushing the last num into total (there's no trailing operator to trigger it). Option C treats each digit as a separate single-digit number, breaking on any multi-digit number in the expression. Option D uses eval, which is unsafe, and it's not implementing the algorithm as required, though it happens to compute the right value for simple cases -- as an implementation choice it doesn't demonstrate correct understanding of the parsing logic being tested and is excluded as the 'correct' pattern here since it bypasses evaluation logic. Option A correctly appends a trailing '+' sentinel to flush the last number and processes multi-digit numbers properly."
+  },
+  {
+    "id": 150,
+    "category": "HumanEval",
+    "difficulty": "Easy",
+    "question": "Implement a function that computes the number of ways to climb n stairs, taking either 1 or 2 steps at a time.\n\nWhich implementation is correct?\n\nA)\ndef climb_stairs(n):\n    if n <= 2:\n        return n\n    a, b = 1, 2\n    for _ in range(3, n + 1):\n        a, b = b, a + b\n    return b\n\nB)\ndef climb_stairs(n):\n    if n <= 2:\n        return n\n    a, b = 1, 2\n    for _ in range(3, n):\n        a, b = b, a + b\n    return b\n\nC)\ndef climb_stairs(n):\n    if n <= 2:\n        return n\n    a, b = 0, 1\n    for _ in range(3, n + 1):\n        a, b = b, a + b\n    return b\n\nD)\ndef climb_stairs(n):\n    return n * 2",
+    "options": {
+      "A": "def climb_stairs(n):\n    if n <= 2:\n        return n\n    a, b = 1, 2\n    for _ in range(3, n + 1):\n        a, b = b, a + b\n    return b",
+      "B": "def climb_stairs(n):\n    if n <= 2:\n        return n\n    a, b = 1, 2\n    for _ in range(3, n):\n        a, b = b, a + b\n    return b",
+      "C": "def climb_stairs(n):\n    if n <= 2:\n        return n\n    a, b = 0, 1\n    for _ in range(3, n + 1):\n        a, b = b, a + b\n    return b",
+      "D": "def climb_stairs(n):\n    return n * 2"
+    },
+    "correct_option": "A",
+    "explanation": "Option B's range stops one iteration short (range(3, n) instead of range(3, n+1)), giving an off-by-one error for n greater than 2. Option C initializes a and b incorrectly as 0 and 1 instead of 1 and 2, producing wrong results since climb_stairs(1) should be 1 and climb_stairs(2) should be 2. Option D uses an incorrect formula unrelated to the actual Fibonacci-like recurrence governing this problem. Option A correctly initializes the base cases and iterates the proper number of times."
+  }
+]

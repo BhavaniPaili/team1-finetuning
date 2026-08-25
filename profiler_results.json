@@ -1,0 +1,302 @@
+{
+    "model_id": "google/gemma-4-12B-it",
+    "total_layers": 48,
+    "recommended_layers": [
+        7,
+        8,
+        21,
+        22
+    ],
+    "top_activation_layers": [],
+    "top_gradient_layers": [],
+    "raw_metrics": {
+        "layer_0": {
+            "layer_index": 0,
+            "avg_activation_variance": 2.034341013431549,
+            "avg_gradient_norm": 442.1412601918759,
+            "combined_score": 0.539844252228147
+        },
+        "layer_1": {
+            "layer_index": 1,
+            "avg_activation_variance": 1.2390346858236525,
+            "avg_gradient_norm": 463.8730908531209,
+            "combined_score": 0.5154125447828789
+        },
+        "layer_2": {
+            "layer_index": 2,
+            "avg_activation_variance": 1.7507470866044363,
+            "avg_gradient_norm": 260.54177365835693,
+            "combined_score": 0.3495367267651238
+        },
+        "layer_3": {
+            "layer_index": 3,
+            "avg_activation_variance": 1.3717195769151052,
+            "avg_gradient_norm": 320.44255423299995,
+            "combined_score": 0.38540821904223715
+        },
+        "layer_4": {
+            "layer_index": 4,
+            "avg_activation_variance": 0.37353987329536015,
+            "avg_gradient_norm": 268.96484186744823,
+            "combined_score": 0.2792158496382224
+        },
+        "layer_5": {
+            "layer_index": 5,
+            "avg_activation_variance": 0.9695188883278105,
+            "avg_gradient_norm": 342.6988997291747,
+            "combined_score": 0.3838575245268341
+        },
+        "layer_6": {
+            "layer_index": 6,
+            "avg_activation_variance": 0.9594813115066952,
+            "avg_gradient_norm": 615.7481828897302,
+            "combined_score": 0.6451549995544759
+        },
+        "layer_7": {
+            "layer_index": 7,
+            "avg_activation_variance": 0.5899732189046012,
+            "avg_gradient_norm": 978.1077528493352,
+            "combined_score": 0.9716425608276834
+        },
+        "layer_8": {
+            "layer_index": 8,
+            "avg_activation_variance": 2.7853051516744824,
+            "avg_gradient_norm": 1042.6946803558646,
+            "combined_score": 1.1585565894627108
+        },
+        "layer_9": {
+            "layer_index": 9,
+            "avg_activation_variance": 1.5693188395765092,
+            "avg_gradient_norm": 460.8852324602033,
+            "combined_score": 0.5313488209905869
+        },
+        "layer_10": {
+            "layer_index": 10,
+            "avg_activation_variance": 0.1513598626686467,
+            "avg_gradient_norm": 623.0932733509834,
+            "combined_score": 0.6061961233170222
+        },
+        "layer_11": {
+            "layer_index": 11,
+            "avg_activation_variance": 0.20486852021680937,
+            "avg_gradient_norm": 696.5660424122436,
+            "combined_score": 0.6797064806283629
+        },
+        "layer_12": {
+            "layer_index": 12,
+            "avg_activation_variance": 1.1011922323041492,
+            "avg_gradient_norm": 850.127245506706,
+            "combined_score": 0.8780041153572505
+        },
+        "layer_13": {
+            "layer_index": 13,
+            "avg_activation_variance": 3.7040135264396667,
+            "avg_gradient_norm": 581.2513876829934,
+            "combined_score": 0.7683062715491327
+        },
+        "layer_14": {
+            "layer_index": 14,
+            "avg_activation_variance": 6.3731388383441505,
+            "avg_gradient_norm": 350.58226647742714,
+            "combined_score": 0.6990251627117485
+        },
+        "layer_15": {
+            "layer_index": 15,
+            "avg_activation_variance": 9.273593420452542,
+            "avg_gradient_norm": 170.95882775748686,
+            "combined_score": 0.6918682708218069
+        },
+        "layer_16": {
+            "layer_index": 16,
+            "avg_activation_variance": 11.666715394126044,
+            "avg_gradient_norm": 233.74188637041027,
+            "combined_score": 0.888311710419292
+        },
+        "layer_17": {
+            "layer_index": 17,
+            "avg_activation_variance": 4.975708627700806,
+            "avg_gradient_norm": 281.5721705325394,
+            "combined_score": 0.5532905206113017
+        },
+        "layer_18": {
+            "layer_index": 18,
+            "avg_activation_variance": 5.128378915786743,
+            "avg_gradient_norm": 171.66854339341856,
+            "combined_score": 0.4565779862333793
+        },
+        "layer_19": {
+            "layer_index": 19,
+            "avg_activation_variance": 7.359892463684082,
+            "avg_gradient_norm": 145.50227503977948,
+            "combined_score": 0.5585145218592988
+        },
+        "layer_20": {
+            "layer_index": 20,
+            "avg_activation_variance": 11.32856667306688,
+            "avg_gradient_norm": 65.79922811574295,
+            "combined_score": 0.7079962218866032
+        },
+        "layer_21": {
+            "layer_index": 21,
+            "avg_activation_variance": 14.96894153489007,
+            "avg_gradient_norm": 44.90164884435896,
+            "combined_score": 0.8951867074555323
+        },
+        "layer_22": {
+            "layer_index": 22,
+            "avg_activation_variance": 17.566631327735053,
+            "avg_gradient_norm": 35.37795989607788,
+            "combined_score": 1.033929356850659
+        },
+        "layer_23": {
+            "layer_index": 23,
+            "avg_activation_variance": 12.114064598083496,
+            "avg_gradient_norm": 48.30875842126356,
+            "combined_score": 0.7359372672705495
+        },
+        "layer_24": {
+            "layer_index": 24,
+            "avg_activation_variance": 11.416490989261204,
+            "avg_gradient_norm": 69.6954593971209,
+            "combined_score": 0.7167381055576953
+        },
+        "layer_25": {
+            "layer_index": 25,
+            "avg_activation_variance": 11.26631916893853,
+            "avg_gradient_norm": 78.7739634512025,
+            "combined_score": 0.7168961791255672
+        },
+        "layer_26": {
+            "layer_index": 26,
+            "avg_activation_variance": 10.682825533548991,
+            "avg_gradient_norm": 60.23303294110305,
+            "combined_score": 0.6658984112230806
+        },
+        "layer_27": {
+            "layer_index": 27,
+            "avg_activation_variance": 8.77294013235304,
+            "avg_gradient_norm": 73.06662801532536,
+            "combined_score": 0.5694841678929206
+        },
+        "layer_28": {
+            "layer_index": 28,
+            "avg_activation_variance": 8.9043308046129,
+            "avg_gradient_norm": 61.921941787072555,
+            "combined_score": 0.566275377330709
+        },
+        "layer_29": {
+            "layer_index": 29,
+            "avg_activation_variance": 3.2409639517466227,
+            "avg_gradient_norm": 71.17437810636928,
+            "combined_score": 0.2527555103868553
+        },
+        "layer_30": {
+            "layer_index": 30,
+            "avg_activation_variance": 2.5055673718452454,
+            "avg_gradient_norm": 152.27027508334595,
+            "combined_score": 0.28866754843639575
+        },
+        "layer_31": {
+            "layer_index": 31,
+            "avg_activation_variance": 2.822829842567444,
+            "avg_gradient_norm": 75.75562370566114,
+            "combined_score": 0.23334642149317908
+        },
+        "layer_32": {
+            "layer_index": 32,
+            "avg_activation_variance": 5.501001334190368,
+            "avg_gradient_norm": 46.2954351152189,
+            "combined_score": 0.35755041089240275
+        },
+        "layer_33": {
+            "layer_index": 33,
+            "avg_activation_variance": 7.002573484844632,
+            "avg_gradient_norm": 44.31550315539241,
+            "combined_score": 0.44113021269091596
+        },
+        "layer_34": {
+            "layer_index": 34,
+            "avg_activation_variance": 6.6801553540759615,
+            "avg_gradient_norm": 35.08993173667505,
+            "combined_score": 0.4139283857672063
+        },
+        "layer_35": {
+            "layer_index": 35,
+            "avg_activation_variance": 3.2831545538372464,
+            "avg_gradient_norm": 53.239358091675584,
+            "combined_score": 0.23795661325645906
+        },
+        "layer_36": {
+            "layer_index": 36,
+            "avg_activation_variance": 3.145340010854933,
+            "avg_gradient_norm": 34.94566455197685,
+            "combined_score": 0.21256673620136746
+        },
+        "layer_37": {
+            "layer_index": 37,
+            "avg_activation_variance": 4.159957310888502,
+            "avg_gradient_norm": 55.73525591925177,
+            "combined_score": 0.29026328367571747
+        },
+        "layer_38": {
+            "layer_index": 38,
+            "avg_activation_variance": 6.343952171007792,
+            "avg_gradient_norm": 50.37997552643112,
+            "combined_score": 0.40945361640878497
+        },
+        "layer_39": {
+            "layer_index": 39,
+            "avg_activation_variance": 5.223667348755731,
+            "avg_gradient_norm": 69.85814231355371,
+            "combined_score": 0.36436076293082437
+        },
+        "layer_40": {
+            "layer_index": 40,
+            "avg_activation_variance": 2.9177723818355137,
+            "avg_gradient_norm": 74.21883598139853,
+            "combined_score": 0.23727726932459814
+        },
+        "layer_41": {
+            "layer_index": 41,
+            "avg_activation_variance": 2.33956568174892,
+            "avg_gradient_norm": 121.23185579857358,
+            "combined_score": 0.24945021267900985
+        },
+        "layer_42": {
+            "layer_index": 42,
+            "avg_activation_variance": 2.789789483282301,
+            "avg_gradient_norm": 43.50367224729127,
+            "combined_score": 0.20053421487681164
+        },
+        "layer_43": {
+            "layer_index": 43,
+            "avg_activation_variance": 2.9844223539034527,
+            "avg_gradient_norm": 43.958294530234575,
+            "combined_score": 0.21204991431941644
+        },
+        "layer_44": {
+            "layer_index": 44,
+            "avg_activation_variance": 3.16716036134296,
+            "avg_gradient_norm": 43.458320182768226,
+            "combined_score": 0.22197297620811512
+        },
+        "layer_45": {
+            "layer_index": 45,
+            "avg_activation_variance": 2.781514154540168,
+            "avg_gradient_norm": 61.68105902892876,
+            "combined_score": 0.21749621931321822
+        },
+        "layer_46": {
+            "layer_index": 46,
+            "avg_activation_variance": 1.888286198510064,
+            "avg_gradient_norm": 63.43147664281294,
+            "combined_score": 0.16832696995522436
+        },
+        "layer_47": {
+            "layer_index": 47,
+            "avg_activation_variance": 0.0189594448544085,
+            "avg_gradient_norm": 126.84890555313326,
+            "combined_score": 0.1227341764124885
+        }
+    }
+}

@@ -1,0 +1,323 @@
+{
+    "dataset": "/workspace/runpod_gemma_pipeline/data/train_dataset.jsonl",
+    "model": "google/gemma-4-12B-it",
+    "max_length": 512,
+    "total_examples": 1367,
+    "minimum_token_length": 154,
+    "maximum_token_length": 1244,
+    "average_token_length": 284.73,
+    "median_token_length": 256,
+    "fully_preserved": 1316,
+    "truncated": 51,
+    "percentage_truncated": 3.73,
+    "total_tokens_discarded": 20554,
+    "average_tokens_discarded_per_truncated_example": 403.02,
+    "truncated_examples": [
+        {
+            "index": 1305,
+            "original_tokens": 1244,
+            "tokens_kept": 512,
+            "tokens_discarded": 732
+        },
+        {
+            "index": 426,
+            "original_tokens": 1216,
+            "tokens_kept": 512,
+            "tokens_discarded": 704
+        },
+        {
+            "index": 1341,
+            "original_tokens": 1141,
+            "tokens_kept": 512,
+            "tokens_discarded": 629
+        },
+        {
+            "index": 560,
+            "original_tokens": 1121,
+            "tokens_kept": 512,
+            "tokens_discarded": 609
+        },
+        {
+            "index": 1085,
+            "original_tokens": 1118,
+            "tokens_kept": 512,
+            "tokens_discarded": 606
+        },
+        {
+            "index": 738,
+            "original_tokens": 1102,
+            "tokens_kept": 512,
+            "tokens_discarded": 590
+        },
+        {
+            "index": 1303,
+            "original_tokens": 1094,
+            "tokens_kept": 512,
+            "tokens_discarded": 582
+        },
+        {
+            "index": 1340,
+            "original_tokens": 1065,
+            "tokens_kept": 512,
+            "tokens_discarded": 553
+        },
+        {
+            "index": 1306,
+            "original_tokens": 1049,
+            "tokens_kept": 512,
+            "tokens_discarded": 537
+        },
+        {
+            "index": 1073,
+            "original_tokens": 1042,
+            "tokens_kept": 512,
+            "tokens_discarded": 530
+        },
+        {
+            "index": 326,
+            "original_tokens": 1017,
+            "tokens_kept": 512,
+            "tokens_discarded": 505
+        },
+        {
+            "index": 535,
+            "original_tokens": 1007,
+            "tokens_kept": 512,
+            "tokens_discarded": 495
+        },
+        {
+            "index": 626,
+            "original_tokens": 1001,
+            "tokens_kept": 512,
+            "tokens_discarded": 489
+        },
+        {
+            "index": 587,
+            "original_tokens": 997,
+            "tokens_kept": 512,
+            "tokens_discarded": 485
+        },
+        {
+            "index": 2,
+            "original_tokens": 995,
+            "tokens_kept": 512,
+            "tokens_discarded": 483
+        },
+        {
+            "index": 705,
+            "original_tokens": 987,
+            "tokens_kept": 512,
+            "tokens_discarded": 475
+        },
+        {
+            "index": 677,
+            "original_tokens": 985,
+            "tokens_kept": 512,
+            "tokens_discarded": 473
+        },
+        {
+            "index": 1339,
+            "original_tokens": 984,
+            "tokens_kept": 512,
+            "tokens_discarded": 472
+        },
+        {
+            "index": 1030,
+            "original_tokens": 970,
+            "tokens_kept": 512,
+            "tokens_discarded": 458
+        },
+        {
+            "index": 864,
+            "original_tokens": 961,
+            "tokens_kept": 512,
+            "tokens_discarded": 449
+        },
+        {
+            "index": 809,
+            "original_tokens": 954,
+            "tokens_kept": 512,
+            "tokens_discarded": 442
+        },
+        {
+            "index": 1107,
+            "original_tokens": 953,
+            "tokens_kept": 512,
+            "tokens_discarded": 441
+        },
+        {
+            "index": 1302,
+            "original_tokens": 949,
+            "tokens_kept": 512,
+            "tokens_discarded": 437
+        },
+        {
+            "index": 142,
+            "original_tokens": 938,
+            "tokens_kept": 512,
+            "tokens_discarded": 426
+        },
+        {
+            "index": 10,
+            "original_tokens": 936,
+            "tokens_kept": 512,
+            "tokens_discarded": 424
+        },
+        {
+            "index": 1139,
+            "original_tokens": 927,
+            "tokens_kept": 512,
+            "tokens_discarded": 415
+        },
+        {
+            "index": 278,
+            "original_tokens": 901,
+            "tokens_kept": 512,
+            "tokens_discarded": 389
+        },
+        {
+            "index": 261,
+            "original_tokens": 900,
+            "tokens_kept": 512,
+            "tokens_discarded": 388
+        },
+        {
+            "index": 826,
+            "original_tokens": 879,
+            "tokens_kept": 512,
+            "tokens_discarded": 367
+        },
+        {
+            "index": 1337,
+            "original_tokens": 874,
+            "tokens_kept": 512,
+            "tokens_discarded": 362
+        },
+        {
+            "index": 1183,
+            "original_tokens": 873,
+            "tokens_kept": 512,
+            "tokens_discarded": 361
+        },
+        {
+            "index": 1338,
+            "original_tokens": 865,
+            "tokens_kept": 512,
+            "tokens_discarded": 353
+        },
+        {
+            "index": 814,
+            "original_tokens": 862,
+            "tokens_kept": 512,
+            "tokens_discarded": 350
+        },
+        {
+            "index": 902,
+            "original_tokens": 862,
+            "tokens_kept": 512,
+            "tokens_discarded": 350
+        },
+        {
+            "index": 1304,
+            "original_tokens": 859,
+            "tokens_kept": 512,
+            "tokens_discarded": 347
+        },
+        {
+            "index": 173,
+            "original_tokens": 853,
+            "tokens_kept": 512,
+            "tokens_discarded": 341
+        },
+        {
+            "index": 371,
+            "original_tokens": 853,
+            "tokens_kept": 512,
+            "tokens_discarded": 341
+        },
+        {
+            "index": 90,
+            "original_tokens": 828,
+            "tokens_kept": 512,
+            "tokens_discarded": 316
+        },
+        {
+            "index": 574,
+            "original_tokens": 826,
+            "tokens_kept": 512,
+            "tokens_discarded": 314
+        },
+        {
+            "index": 1068,
+            "original_tokens": 824,
+            "tokens_kept": 512,
+            "tokens_discarded": 312
+        },
+        {
+            "index": 194,
+            "original_tokens": 820,
+            "tokens_kept": 512,
+            "tokens_discarded": 308
+        },
+        {
+            "index": 821,
+            "original_tokens": 819,
+            "tokens_kept": 512,
+            "tokens_discarded": 307
+        },
+        {
+            "index": 1342,
+            "original_tokens": 815,
+            "tokens_kept": 512,
+            "tokens_discarded": 303
+        },
+        {
+            "index": 1301,
+            "original_tokens": 814,
+            "tokens_kept": 512,
+            "tokens_discarded": 302
+        },
+        {
+            "index": 538,
+            "original_tokens": 806,
+            "tokens_kept": 512,
+            "tokens_discarded": 294
+        },
+        {
+            "index": 688,
+            "original_tokens": 797,
+            "tokens_kept": 512,
+            "tokens_discarded": 285
+        },
+        {
+            "index": 1095,
+            "original_tokens": 780,
+            "tokens_kept": 512,
+            "tokens_discarded": 268
+        },
+        {
+            "index": 221,
+            "original_tokens": 592,
+            "tokens_kept": 512,
+            "tokens_discarded": 80
+        },
+        {
+            "index": 724,
+            "original_tokens": 557,
+            "tokens_kept": 512,
+            "tokens_discarded": 45
+        },
+        {
+            "index": 760,
+            "original_tokens": 540,
+            "tokens_kept": 512,
+            "tokens_discarded": 28
+        },
+        {
+            "index": 156,
+            "original_tokens": 514,
+            "tokens_kept": 512,
+            "tokens_discarded": 2
+        }
+    ]
+}
